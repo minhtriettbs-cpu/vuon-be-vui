@@ -15,4 +15,16 @@
 
 ## Cách dùng
 
-Mở `index.html` bằng Chrome, Edge hoặc Safari. Giọng đọc cần máy có sẵn giọng tiếng Việt.
+Mở `index.html` bằng Chrome, Edge hoặc Safari (để cả thư mục `audio` bên cạnh).
+
+## Giọng đọc
+
+Mọi câu app đọc là file mp3 giọng nữ tiếng Việt thu sẵn trong `audio/` (giọng “Thùy Dung” của VieNeu-TTS, chạy offline), nên giọng giống nhau trên mọi máy, kể cả iPad/iPhone.
+
+Thêm câu mới: thêm vào hàm `allPhrases()` trong `index.html`, rồi chạy trong thư mục `phan mem`:
+
+```
+.venv\Scripts\python.exe vuon-be-vui\tao_giong.py
+```
+
+Đổi giọng: thêm `--giong "Mỹ Duyên"` (hoặc Thục Đoan, Kim Thanh).
