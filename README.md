@@ -21,10 +21,20 @@ Mở `index.html` bằng Chrome, Edge hoặc Safari (để cả thư mục `audi
 
 Mọi câu app đọc là file mp3 giọng nữ tiếng Việt thu sẵn trong `audio/` (giọng “Thùy Dung” của VieNeu-TTS, chạy offline), nên giọng giống nhau trên mọi máy, kể cả iPad/iPhone.
 
-Thêm câu mới: thêm vào hàm `allPhrases()` trong `index.html`, rồi chạy trong thư mục `phan mem`:
+Thêm câu mới: thêm vào hàm `allPhrases()` trong `src/index.html`, rồi chạy trong thư mục `phan mem`:
 
 ```
 .venv\Scripts\python.exe vuon-be-vui\tao_giong.py
 ```
 
 Đổi giọng: thêm `--giong "Mỹ Duyên"` (hoặc Thục Đoan, Kim Thanh).
+
+## Sửa app
+
+Đừng sửa thẳng `index.html`: file đó được dựng tự động từ `src/index.html`. Khi dựng, mọi đoạn code được chuyển sang dạng cũ (ES5), và CSS có thêm phần dự phòng, để Safari trên iPad đời cũ (iOS 9 trở lên) vẫn chạy được.
+
+Sửa `src/index.html`, rồi chạy trong thư mục `vuon-be-vui` (lần đầu chạy `npm install` trước):
+
+```
+node build.js
+```

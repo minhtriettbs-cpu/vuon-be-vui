@@ -38,7 +38,7 @@ process.stdout.write(JSON.stringify(ctx.window.allPhrases()));
 
 
 def lay_cau():
-    r = subprocess.run(["node", "-e", NODE, str(GOC / "index.html")], capture_output=True, text=True, encoding="utf-8")
+    r = subprocess.run(["node", "-e", NODE, str(GOC / "src" / "index.html")], capture_output=True, text=True, encoding="utf-8")
     if r.returncode:
         sys.exit("Không đọc được danh sách câu từ index.html:\n" + r.stderr)
     return [" ".join(c.split()) for c in json.loads(r.stdout)]

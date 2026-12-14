@@ -1,0 +1,10 @@
+{
+  "name": "vuon-be-vui",
+  "private": true,
+  "description": "Dựng index.html (ES5, chạy cả iPad đời cũ) từ src/index.html",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0"
+  }
+}

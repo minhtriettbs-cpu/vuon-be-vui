@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- File này được dựng tự động từ src/index.html bằng "node build.js". Hãy sửa src/index.html. -->
 <html lang="vi">
 <head>
 <meta charset="utf-8">
@@ -20,7 +21,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webki
 button:focus-visible,input:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 header{background:var(--sun);padding:14px 16px 0}
 .top{max-width:1240px;margin:auto;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0;font-weight:800}
+h1{font-size:5vw;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0;font-weight:800}
 .hi{color:var(--soft);font-weight:700;margin:0}
 .stars{margin-left:auto;background:var(--card);border-radius:999px;padding:6px 16px;font-weight:800;font-size:22px;box-shadow:0 3px 0 var(--line)}
 nav{max-width:1240px;margin:12px auto 0;display:flex;gap:6px;overflow-x:auto;padding-bottom:0}
@@ -28,7 +29,7 @@ nav button{flex:none;padding:10px 16px 12px;border-radius:18px 18px 0 0;font-wei
 nav button[aria-selected=true]{background:var(--bg)}
 main{max-width:1240px;margin:auto;padding:18px 16px 60px}
 section{display:none}section.on{display:block}
-h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 4px}
+h2{font-size:4vw;font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 4px}
 .sub{color:var(--soft);margin:0 0 16px}
 .card{background:var(--card);border-radius:24px;padding:18px;box-shadow:0 4px 0 var(--line)}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
@@ -42,20 +43,20 @@ h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 4px}
 
 /* Piano */
 .stage{display:flex;align-items:center;gap:14px;margin-bottom:12px;flex-wrap:wrap}
-#bubble{font-size:clamp(38px,7vw,64px);font-weight:800;line-height:1;min-width:3.2em;text-align:center;padding:10px 18px;border-radius:24px;background:var(--card);box-shadow:0 4px 0 var(--line);transition:transform .1s}
+#bubble{font-size:7vw;font-size:clamp(38px,7vw,64px);font-weight:800;line-height:1;min-width:3.2em;text-align:center;padding:10px 18px;border-radius:24px;background:var(--card);box-shadow:0 4px 0 var(--line);transition:transform .1s}
 #bubble.pop{transform:scale(1.12)}
 #msg{font-size:20px;font-weight:700;flex:1 1 220px}
 .kbwrap{background:#3b2a4f;border-radius:22px;padding:14px 10px 10px;box-shadow:0 6px 0 #251a33}
-#kb{position:relative;display:flex;height:clamp(190px,32vw,280px);-webkit-user-select:none;user-select:none;touch-action:none}
+#kb{position:relative;display:flex;height:32vw;height:clamp(190px,32vw,280px);-webkit-user-select:none;user-select:none;touch-action:none}
 .w{flex:1;margin:0 2px;background:#fff;border-radius:0 0 12px 12px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:10px;box-shadow:inset 0 -8px 0 var(--c);color:#2b2340}
-.w i{font-style:normal;font-weight:800;font-size:clamp(12px,2vw,18px);background:var(--c);color:#fff;border-radius:999px;padding:0 6px;margin-bottom:4px;text-shadow:0 1px 0 rgba(0,0,0,.25)}
+.w i{font-style:normal;font-weight:800;font-size:2vw;font-size:clamp(12px,2vw,18px);background:var(--c);color:#fff;border-radius:999px;padding:0 6px;margin-bottom:4px;text-shadow:0 1px 0 rgba(0,0,0,.25)}
 .w small{font-size:13px;color:#8a7fa0}
 .w.on{background:linear-gradient(#fff,var(--c) 140%);transform:translateY(3px)}
 .b{position:absolute;top:0;width:calc(100%/14*.62);height:60%;background:#1d1528;border-radius:0 0 8px 8px;transform:translateX(-50%);z-index:2;box-shadow:inset 0 -6px 0 #000}
 .b.on{background:#5a4a78}
 .next{animation:glow .9s ease-in-out infinite alternate}
 .w.next{background:linear-gradient(#fff 10%,var(--c) 220%)}
-.w.next::before{content:"👇";position:absolute;top:8px;font-size:clamp(20px,3.5vw,32px);animation:bob .6s ease-in-out infinite alternate}
+.w.next::before{content:"👇";position:absolute;top:8px;font-size:3.5vw;font-size:clamp(20px,3.5vw,32px);animation:bob .6s ease-in-out infinite alternate}
 @keyframes glow{to{box-shadow:inset 0 -8px 0 var(--c),0 0 18px 4px var(--c)}}
 @keyframes bob{to{transform:translateY(8px)}}
 .shake{animation:shake .35s}
@@ -76,8 +77,8 @@ ol.steps{margin:6px 0 0;padding-left:22px}ol.steps li{margin:6px 0}
 select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:4px 10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
 
 /* Quiz */
-.q{font-size:clamp(28px,5vw,44px);font-weight:800;text-align:center;margin:4px 0}
-.vis{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:clamp(34px,6vw,52px);min-height:70px;align-items:center;margin:10px 0}
+.q{font-size:5vw;font-size:clamp(28px,5vw,44px);font-weight:800;text-align:center;margin:4px 0}
+.vis{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:6vw;font-size:clamp(34px,6vw,52px);min-height:70px;align-items:center;margin:10px 0}
 .vis:empty{display:none}
 .vis .grp{display:flex;flex-wrap:wrap;gap:4px;max-width:330px;justify-content:center;padding:6px 10px;border-radius:18px;background:var(--grp)}
 .vis .x{position:relative;opacity:.35}.vis .x::after{content:"✖";position:absolute;inset:0;color:var(--hot);font-size:.8em;display:grid;place-items:center}
@@ -93,13 +94,13 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:4p
 .abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
 .abc button{aspect-ratio:1;border-radius:18px;font-size:32px;font-weight:800;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.18)}
 #bigL{display:flex;align-items:center;gap:18px;justify-content:center;flex-wrap:wrap}
-#bigL .l{font-size:clamp(80px,14vw,130px);font-weight:800;line-height:1;color:var(--hot)}
-#bigL .e{font-size:clamp(70px,12vw,110px);line-height:1}
-#bigL .w2{font-size:clamp(28px,5vw,42px);font-weight:800}
+#bigL .l{font-size:14vw;font-size:clamp(80px,14vw,130px);font-weight:800;line-height:1;color:var(--hot)}
+#bigL .e{font-size:12vw;font-size:clamp(70px,12vw,110px);line-height:1}
+#bigL .w2{font-size:5vw;font-size:clamp(28px,5vw,42px);font-weight:800}
 
 /* Memory */
 #mem{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:560px;margin:10px auto 0}
-#mem button{aspect-ratio:1;border-radius:18px;font-size:clamp(32px,8vw,54px);background:var(--sky);box-shadow:0 4px 0 #1f7fc0;color:transparent;transition:background .2s}
+#mem button{aspect-ratio:1;border-radius:18px;font-size:8vw;font-size:clamp(32px,8vw,54px);background:var(--sky);box-shadow:0 4px 0 #1f7fc0;color:transparent;transition:background .2s}
 #mem button.up,#mem button.got{background:var(--card);color:inherit;box-shadow:0 4px 0 var(--line)}
 #mem button.got{outline:3px solid var(--ok)}
 
@@ -113,7 +114,7 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:4p
 .chal{font-size:20px;font-weight:700;padding:12px 16px;border-radius:18px;background:var(--tint);margin-bottom:12px}
 
 /* Ideas */
-.qcard{font-size:clamp(22px,3.5vw,30px);font-weight:800;line-height:1.25;padding:26px;border-radius:24px;background:var(--hot);color:#fff;min-height:150px;display:flex;align-items:center}
+.qcard{font-size:3.5vw;font-size:clamp(22px,3.5vw,30px);font-weight:800;line-height:1.25;padding:26px;border-radius:24px;background:var(--hot);color:#fff;min-height:150px;display:flex;align-items:center}
 .prompts{display:grid;gap:10px;margin-top:10px}
 .pr{display:flex;gap:10px;align-items:flex-start;background:var(--card);border-radius:18px;padding:12px 14px;box-shadow:0 3px 0 var(--line)}
 .pr p{margin:0;flex:1}
@@ -123,37 +124,52 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:4p
 /* Baby (2 tuổi) */
 .modes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .modes .btn{font-size:18px;min-height:56px}
-#bs{position:relative;min-height:min(70vh,560px);border-radius:28px;background:var(--tint);padding:16px;overflow:hidden;box-shadow:0 4px 0 var(--line);-webkit-user-select:none;user-select:none}
+#bs{position:relative;min-height:70vh;min-height:min(70vh,560px);border-radius:28px;background:var(--tint);padding:16px;overflow:hidden;box-shadow:0 4px 0 var(--line);-webkit-user-select:none;user-select:none}
 .big{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px}
-.big button{aspect-ratio:1;border-radius:28px;background:var(--card);font-size:clamp(64px,12vw,96px);box-shadow:0 6px 0 var(--line);display:grid;place-items:center;line-height:1}
+.big button{aspect-ratio:1;border-radius:28px;background:var(--card);font-size:12vw;font-size:clamp(64px,12vw,96px);box-shadow:0 6px 0 var(--line);display:grid;place-items:center;line-height:1}
 .big button span{font-size:20px;font-weight:800;display:block;margin-top:-6px}
 .hop{animation:hop .5s}
 @keyframes hop{40%{transform:translateY(-22px) scale(1.12) rotate(-6deg)}}
-.bigq{font-size:clamp(28px,5vw,42px);font-weight:800;text-align:center;margin:6px 0 16px}
-.two{display:flex;justify-content:center;gap:clamp(16px,5vw,48px);flex-wrap:wrap}
-.two button{width:clamp(130px,32vw,220px);aspect-ratio:1;display:grid;place-items:center;transition:transform .15s}
+.bigq{font-size:5vw;font-size:clamp(28px,5vw,42px);font-weight:800;text-align:center;margin:6px 0 16px}
+.two{display:flex;justify-content:center;gap:5vw;gap:clamp(16px,5vw,48px);flex-wrap:wrap}
+.two button{width:32vw;width:clamp(130px,32vw,220px);aspect-ratio:1;display:grid;place-items:center;transition:transform .15s}
 .two button.ok{transform:scale(1.12)}
 .bub{position:absolute;bottom:-160px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff 0 12%,var(--c) 45%,var(--c) 100%);box-shadow:inset -6px -10px 18px rgba(0,0,0,.25);opacity:.85;animation:rise var(--d) linear forwards;font-size:calc(var(--s)*.45)}
 .bub.pop{animation:popb .25s forwards}
-@keyframes rise{to{transform:translateY(calc(-1 * (min(70vh,560px) + 200px)))}}
+@keyframes rise{to{transform:translateY(calc(-1 * (70vh + 200px)));transform:translateY(calc(-1 * (min(70vh,560px) + 200px)))}}
 @keyframes popb{to{transform:scale(1.8);opacity:0}}
-.cloud{background:#fff!important;font-size:clamp(64px,12vw,90px)}
-.pads{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:min(60vh,480px)}
-.pads button{border-radius:26px;background:var(--c);font-size:clamp(40px,8vw,70px);box-shadow:0 8px 0 rgba(0,0,0,.25);display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px}
+.cloud{background:#fff!important;font-size:12vw;font-size:clamp(64px,12vw,90px)}
+.pads{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;height:60vh;height:min(60vh,480px)}
+.pads button{border-radius:26px;background:var(--c);font-size:8vw;font-size:clamp(40px,8vw,70px);box-shadow:0 8px 0 rgba(0,0,0,.25);display:flex;align-items:flex-end;justify-content:center;padding-bottom:18px}
 .pads button:active,.pads button.on{transform:translateY(6px);box-shadow:none}
-#bsay{font-size:clamp(26px,4.5vw,38px);font-weight:800;text-align:center;min-height:52px;margin:12px 0 0}
+#bsay{font-size:4.5vw;font-size:clamp(26px,4.5vw,38px);font-weight:800;text-align:center;min-height:52px;margin:12px 0 0}
 
 #toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-150%);background:var(--ok);color:#fff;font-weight:800;font-size:24px;padding:10px 24px;border-radius:999px;z-index:50;transition:transform .3s;box-shadow:0 6px 0 #1d8655}
 #toast.show{transform:translate(-50%,0)}
 .cf{position:fixed;top:-40px;font-size:30px;z-index:40;pointer-events:none;animation:fall 1.6s ease-in forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+/* Safari đời cũ (iPad iOS 9–14): không có aspect-ratio, gap của flex, gap của grid kiểu mới */
+@supports not (aspect-ratio:1){.abc button{height:68px}#mem button{height:110px}.big button{height:150px}.two button{height:32vw;max-height:220px;min-height:130px}}
+@supports not (inset:0){.top>*,nav>*,.row>*,.stage>*,#seq>*,.legend>*,.vis>*,.opts>*,.lvl>*,#bigL>*,.pal>*,.pr>*,.modes>*,.two>*{margin:4px}
+.grid2{grid-gap:16px}.songs{grid-gap:10px}.abc{grid-gap:8px}#mem{grid-gap:10px}.prompts{grid-gap:10px}.big{grid-gap:14px}.pads{grid-gap:10px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="boot" style="position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:#2b2340;color:#fff;padding:10px 14px;border-radius:14px;font:15px/1.4 system-ui,sans-serif">Đang tải app… Nếu dòng này không biến mất, app chưa chạy được trên máy này. Hãy mở link bằng Safari (không mở file trong ứng dụng Tệp).</div>
 <script>
-window.onerror=function(m,src,line,col){var b=document.getElementById('boot');if(b){b.style.background='#c0392b';b.textContent='Lỗi: '+m+' (dòng '+line+':'+col+'). Chụp màn hình này gửi cho người làm app nhé.'}};
+window.onerror = function (m, src, line, col) {
+  var b = document.getElementById('boot');
+  if (!b) {
+    b = document.createElement('div');
+    b.id = 'boot';
+    b.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:99;color:#fff;padding:10px 14px;border-radius:14px;font:15px/1.4 sans-serif';
+    document.body.appendChild(b);
+  }
+  var v = (navigator.userAgent.match(/OS (\d+)_(\d+)/) || []).slice(1).join('.');
+  b.style.background = '#c0392b';
+  b.textContent = 'Lỗi: ' + m + ' (dòng ' + line + ':' + col + (v ? ', iOS ' + v : '') + '). Chụp màn hình này gửi cho người làm app nhé.';
+};
 </script>
 <header>
   <div class="top">
@@ -286,263 +302,1300 @@ window.onerror=function(m,src,line,col){var b=document.getElementById('boot');if
 <script src="audio/am_thanh.js"></script>
 
 <script>
+(function(){
+var d=function(o,k,f){if(!o[k])Object.defineProperty(o,k,{value:f,writable:true,configurable:true})};
+d(Object,'values',function(o){return Object.keys(o).map(function(k){return o[k]})});
+d(Object,'entries',function(o){return Object.keys(o).map(function(k){return [k,o[k]]})});
+d(Object,'assign',function(t){for(var i=1;i<arguments.length;i++){var s=arguments[i];if(s)for(var k in s)if(Object.prototype.hasOwnProperty.call(s,k))t[k]=s[k]}return t});
+d(Array,'from',function(a,f){var r=[],n=a.length>>>0;if(typeof a=='string'||n)for(var i=0;i<n;i++)r.push(f?f(a[i],i):a[i]);else if(a&&a.forEach)a.forEach(function(x){r.push(f?f(x,r.length):x)});return r});
+var A=Array.prototype;
+d(A,'find',function(f,t){for(var i=0;i<this.length;i++)if(f.call(t,this[i],i,this))return this[i]});
+d(A,'findIndex',function(f,t){for(var i=0;i<this.length;i++)if(f.call(t,this[i],i,this))return i;return -1});
+d(A,'includes',function(x){return this.indexOf(x)>-1});
+d(A,'fill',function(v){for(var i=0;i<this.length;i++)this[i]=v;return this});
+var S=String.prototype;
+d(S,'includes',function(x){return this.indexOf(x)>-1});
+d(S,'startsWith',function(x){return this.indexOf(x)===0});
+d(S,'repeat',function(n){return new Array(n+1).join(this)});
+d(S,'padStart',function(n,c){var s=String(this);c=c||' ';while(s.length<n)s=c+s;return s.slice(-n)});
+var E=window.Element&&Element.prototype;
+if(E){d(E,'matches',E.webkitMatchesSelector||E.msMatchesSelector);
+d(E,'closest',function(q){var e=this;while(e&&e.nodeType===1){if(e.matches(q))return e;e=e.parentNode}return null});
+d(E,'remove',function(){if(this.parentNode)this.parentNode.removeChild(this)})}
+if(window.NodeList)d(NodeList.prototype,'forEach',A.forEach);
+})();
+function _slicedToArray(r, e) { return _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArrayLimit(r, t) { var e = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { var l, n, i, a, u = [], o = !0, f = !1; try { if (i = (e = e.call(r)).next, 0 === t) { if (Object(e) !== e) return; o = !1; } else for (; !(o = (l = i.call(e)).done) && (u.push(l.value), u.length !== t); o = !0); } catch (r) { f = !0, n = r; } finally { try { if (!o && null != e["return"] && (a = e["return"](), Object(a) !== a)) return; } finally { if (f) throw n; } } return u; } }
+function _toConsumableArray(r) { var a = _iterableToArray(r); return a === r ? _arrayLikeToArray(r) : a || _unsupportedIterableToArray(r) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _iterableToArray(r) { var e = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { for (var t, o = [], a = e.call(r); !(t = a.next()).done;) o.push(t.value); return o; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
 {
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pick=a=>a[Math.floor(Math.random()*a.length)];
-const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-
-/* ---------- Stars & cheers ---------- */
-let stars=store.get('vbv-stars',0);$('#st').textContent=stars;
-function addStar(n=1){stars+=n;store.set('vbv-stars',stars);$('#st').textContent=stars}
-const PRAISE=['Giỏi quá!','Tuyệt vời!','Bé thông minh ghê!','Đúng rồi!','Hoan hô!','Xuất sắc!'];
-let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),1400)}
-function confetti(){for(let i=0;i<18;i++){const s=document.createElement('span');s.className='cf';s.textContent=pick(['⭐','🎉','🌟','🎈','💖']);s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2300)}}
-
-/* ---------- Audio ---------- */
-/* Chạy được cả trên iPad/iPhone đời cũ (iOS 11–12): không dùng flat(), fromEntries, pointer events bắt buộc. */
-const flat=a=>[].concat.apply([],a),quiet=p=>{if(p&&p.catch)p.catch(()=>{})},PE=!!window.PointerEvent;
-let ac;function A(){if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ac=new C()}if(ac.state!=='running'&&ac.resume)quiet(ac.resume());return ac}
-/* iPad/iPhone chỉ cho phát tiếng sau một lần chạm (touchend/click): mở khoá âm thanh ở lần chạm đầu. */
-function unlock(){const a=A();if(a){const s=a.createBufferSource();s.buffer=a.createBuffer(1,1,22050);s.connect(a.destination);s.start(0)}
-  if(!vox.src){vox.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=';quiet(vox.play())}}
-['touchend','click'].forEach(t=>document.addEventListener(t,unlock,true));
-const PC={C:0,'C#':1,D:2,'D#':3,E:4,F:5,'F#':6,G:7,'G#':8,A:9,'A#':10,B:11};
-const freq=n=>{const m=n.match(/^([A-G]#?)(\d)$/);return 440*2**((12*(+m[2]+1)+PC[m[1]]-69)/12)};
-let inst='piano';
-const VO={piano:{p:[['triangle',1,.5],['sine',2,.15],['sine',3,.05]],d:1.3},box:{p:[['sine',1,.45],['sine',4,.1]],d:.7},organ:{p:[['sine',1,.3],['sine',2,.2],['square',1,.03]],d:.9}};
-function tone(f,dur,v){const a=A();if(!a)return;const t=a.currentTime,g=a.createGain();g.connect(a.destination);
-  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.5,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+dur);
-  v.p.forEach(([w,m,vol])=>{const o=a.createOscillator(),og=a.createGain();o.type=w;o.frequency.value=f*m;og.gain.value=vol;o.connect(og).connect(g);o.start(t);o.stop(t+dur+.05)})}
-const playNote=(n,len=1)=>tone(freq(n),VO[inst].d*Math.max(.6,len),VO[inst]);
-function yay(){['C5','E5','G5','C6'].forEach((n,i)=>setTimeout(()=>tone(freq(n),.5,VO.box),i*90))}
-function oops(){tone(196,.35,{p:[['triangle',1,.4]]})}
-
-/* ---------- Tabs ---------- */
-const inits={};
-function show(t){$$('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));$$('main section').forEach(s=>s.classList.toggle('on',s.id===t));clearInterval(bubT);if(t==='baby'&&inits.baby.done)babyMode(bMode);if(inits[t]&&!inits[t].done){inits[t]();inits[t].done=1}}
-$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.t)});
-
-/* ---------- Piano ---------- */
-const SOL={C:'Đô',D:'Rê',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'};
-const COL={C:'#ff595e',D:'#ff924c',E:'#e8b400',F:'#5fae1b',G:'#1982c4',A:'#6a4c93',B:'#e0479e'};
-const KEYS={a:'C4',s:'D4',d:'E4',f:'F4',g:'G4',h:'A4',j:'B4',q:'C5',w:'D5',e:'E5',r:'F5',t:'G5',y:'A5',u:'B5'};
-const KEYOF={};Object.keys(KEYS).forEach(k=>KEYOF[KEYS[k]]=k.toUpperCase());
-const WH=[];[4,5].forEach(o=>'CDEFGAB'.split('').forEach(l=>WH.push(l+o)));
-const kb=$('#kb');
-kb.innerHTML=WH.map(n=>`<button class="w" data-n="${n}" style="--c:${COL[n[0]]}" aria-label="${SOL[n[0]]}${n[1]==='5'?' cao':''}"><i>${SOL[n[0]]}</i><small>${KEYOF[n]}</small></button>`).join('')
- +WH.map((n,i)=>'CDFGA'.includes(n[0])?`<button class="b" data-n="${n[0]}#${n[1]}" style="left:${(i+1)/14*100}%" aria-label="Phím đen"></button>`:'').join('');
-$('#legend').innerHTML='CDEFGAB'.split('').map(l=>`<span style="background:${COL[l]}">${SOL[l]}</span>`).join('');
-const keyEl=n=>kb.querySelector(`[data-n="${n}"]`);
-function flash(n){const el=keyEl(n);if(!el)return;el.classList.add('on');setTimeout(()=>el.classList.remove('on'),200)}
-function bubble(n){const b=$('#bubble');if(n.includes('#')){b.textContent='♯';b.style.color='var(--ink)'}else{b.textContent=SOL[n[0]];b.style.color=COL[n[0]]}b.classList.add('pop');setTimeout(()=>b.classList.remove('pop'),120)}
-const say=m=>$('#msg').textContent=m;
-
-const SONGS=[
- {t:'Ngôi sao nhỏ',e:'⭐',lv:'Dễ',s:'C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2'},
- {t:'Chú cừu nhỏ',e:'🐑',lv:'Dễ',s:'E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:3'},
- {t:'Đô Rê Mi lên xuống',e:'🪜',lv:'Dễ',s:'C4 D4 E4 F4 G4 A4 B4 C5:2 C5 B4 A4 G4 F4 E4 D4 C4:2'},
- {t:'Kìa con bướm vàng',e:'🦋',lv:'Vừa',s:'G4 A4 B4 G4 G4 A4 B4 G4 B4 C5 D5:2 B4 C5 D5:2 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 G4 D4 G4:2 G4 D4 G4:2'},
- {t:'Mừng sinh nhật',e:'🎂',lv:'Vừa',s:'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2 G4:.75 G4:.25 G5 E5 C5 B4 A4:2 F5:.75 F5:.25 E5 C5 D5 C5:2'},
- {t:'Khúc ca niềm vui',e:'🎉',lv:'Khó',s:'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2'}
-].map(s=>Object.assign({},s,{n:s.s.split(' ').map(x=>{const[a,b]=x.split(':');return{n:a,l:b?+b:1}})}));
-$('#songs').innerHTML=SONGS.map((s,i)=>`<button class="song" data-i="${i}"><span class="e">${s.e}</span><b>${s.t}</b><em>${s.lv} · ${s.n.length} nốt</em></button>`).join('');
-
-let song=null,pos=0,demoT=[],recOn=false,recArr=[],recT0=0;
-function clearNext(){$$('#kb .next').forEach(e=>e.classList.remove('next'))}
-function drawSeq(){const q=$('#seq');if(!song){q.innerHTML='';return}
-  q.innerHTML=song.n.map((x,i)=>`<span style="--c:${COL[x.n[0]]}" class="${i<pos?'done':i===pos?'cur':''}">${SOL[x.n[0]]}</span>`).join('');
-  clearNext();if(pos<song.n.length)keyEl(song.n[pos].n).classList.add('next')}
-function pickSong(i){stopDemo();song=SONGS[i];pos=0;$$('.song').forEach(b=>b.classList.toggle('sel',+b.dataset.i===i));drawSeq();say(`Bài “${song.t}”. Bấm Nghe mẫu, rồi bấm theo ngón tay 👇 nhé!`)}
-$('#songs').addEventListener('click',e=>{const b=e.target.closest('.song');if(b){A();pickSong(+b.dataset.i)}});
-function stopDemo(){demoT.forEach(clearTimeout);demoT=[]}
-function playSeq(list,unit,done){stopDemo();let t=0;list.forEach(x=>{demoT.push(setTimeout(()=>{playNote(x.n,x.l);flash(x.n);bubble(x.n)},t));t+=x.l*unit});if(done)demoT.push(setTimeout(done,t+200))}
-$('#demo').onclick=()=>{A();if(!song)pickSong(0);say('Bé nghe thật kỹ nhé… 🎧');clearNext();playSeq(song.n,450,()=>{drawSeq();say('Đến lượt bé! Bấm phím có ngón tay 👇')})};
-$('#restart').onclick=()=>{if(song){stopDemo();pos=0;drawSeq();say('Mình chơi lại từ đầu nhé!')}};
-$('#free').onclick=()=>{stopDemo();song=null;pos=0;$$('.song').forEach(b=>b.classList.remove('sel'));clearNext();drawSeq();say('Chơi tự do! Bé bấm phím nào cũng được — thử nghĩ ra một giai điệu nhé.')};
-$('#rec').onclick=()=>{A();recOn=!recOn;if(recOn){recArr=[];recT0=performance.now();$('#rec').textContent='⏹ Dừng ghi';$('#rec').classList.add('sel');say('Đang ghi… bé đàn bài của mình đi!')}else{$('#rec').textContent='⏺ Ghi bài của bé';$('#rec').classList.remove('sel');$('#replay').disabled=!recArr.length;if(recArr.length){addStar();say(`Bé đã sáng tác ${recArr.length} nốt! Bấm Nghe lại nhé.`)}}};
-$('#replay').onclick=()=>{stopDemo();recArr.forEach(x=>demoT.push(setTimeout(()=>{playNote(x.n);flash(x.n);bubble(x.n)},x.t)));say('Bài hát của bé đây! 🎶')};
-$('#inst').onchange=e=>{inst=e.target.value;playNote('C5')};
-
-function press(n){A();playNote(n);flash(n);bubble(n);
-  if(recOn)recArr.push({n,t:performance.now()-recT0});
-  if(!song||demoT.length&&pos===0&&$('#kb .next')===null)return;
-  if(pos>=song.n.length)return;
-  const want=song.n[pos].n;
-  if(n===want){pos++;drawSeq();
-    if(pos===song.n.length){addStar(3);confetti();setTimeout(yay,300);toast('Bé đàn xong bài! +3 ⭐');setTimeout(()=>speak('Hoan hô! Bé đàn xong bài rồi!'),900);say(`Hoan hô! Bé đã đàn xong “${song.t}”. Bấm Chơi lại từ đầu hoặc chọn bài khác nhé.`)}
-    else if(pos%8===0)say(pick(PRAISE)+' Tiếp tục nào!')}
-  else{const el=keyEl(want);el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');say(`Gần đúng rồi! Bé tìm phím ${SOL[want[0]]} màu ${'đỏ cam vàng xanh-lá xanh-dương tím hồng'.split(' ')['CDEFGAB'.indexOf(want[0])].replace('-',' ')} có ngón tay 👇 nhé.`)}}
-(PE?['pointerdown']:['touchstart','mousedown']).forEach(t=>kb.addEventListener(t,e=>{const b=e.target.closest('[data-n]');if(b){e.preventDefault();press(b.dataset.n)}}));
-document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;if(!$('#piano').classList.contains('on'))return;if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return;const n=KEYS[e.key.toLowerCase()];if(n){e.preventDefault();press(n)}});
-
-/* ---------- Baby (2 tuổi) ---------- */
-const bs=$('#bs'),bsay=(...p)=>{$('#bsay').textContent=p.join(' ');speak(p)};
-const BC=[['đỏ','#ff3b3b'],['vàng','#ffd000'],['xanh dương','#1e88e5'],['xanh lá','#43a047'],['cam','#ff8a00'],['tím','#8e44ad'],['hồng','#ff5fa2']];
-const BSH=[['tròn','●'],['vuông','■'],['tam giác','▲'],['ngôi sao','★']];
-const BB=[['👀','Đôi mắt'],['👃','Cái mũi'],['👂','Cái tai'],['👄','Cái miệng'],['✋','Bàn tay'],['🦶','Bàn chân'],['💪','Cánh tay'],['🦷','Cái răng']];
-const bodyPh=x=>`${x[1]}! Bé chỉ vào ${x[1].toLowerCase()} của bé nào!`;
-const PENTA=['C5','D5','E5','G5','A5','C6'];
-const ANI=[['🐶','Con chó','gâu gâu'],['🐱','Con mèo','meo meo'],['🐮','Con bò','ùm bò'],['🐷','Con heo','ụt ịt'],['🐔','Con gà','ò ó o'],['🦆','Con vịt','cạp cạp'],['🐸','Con ếch','ộp ộp'],['🐑','Con cừu','be be'],['🐝','Con ong','vo ve'],['🦁','Con sư tử','gừ gừ']];
-let bubT=null,bMode='animals';
-function hop(b){b.classList.remove('hop');void b.offsetWidth;b.classList.add('hop')}
-const ding=()=>{A();tone(freq(pick(PENTA)),.35,VO.box)};
-const tiles=(list,lab)=>'<div class="big">'+list.map((x,i)=>`<button data-i="${i}" aria-label="${x[1]}">${x[0]}<span>${lab(x)}</span></button>`).join('')+'</div>';
-const BM={
- animals(){bs.innerHTML=tiles(ANI,a=>a[1].replace('Con ',''));
-  bs.onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=ANI[+b.dataset.i];hop(b);ding();bsay(`${a[1]} kêu ${a[2]}!`)};
-  bsay('Bé chạm vào con vật nhé!')},
- bubbles(){bs.innerHTML='';let n=0;
-  const spawn=()=>{if(bMode!=='bubbles')return;const b=document.createElement('button');b.className='bub';
-   b.style.cssText=`--s:${rnd(80,130)}px;--c:${pick(PAL.slice(0,7))};--d:${rnd(5,9)}s;left:${rnd(0,85)}%`;
-   b.setAttribute('aria-label','Bong bóng');if(Math.random()<.4)b.textContent=pick(['⭐','🐟','🐥','🌸']);
-   b.addEventListener('animationend',()=>b.remove());bs.appendChild(b)};
-  bs.onclick=e=>{const b=e.target.closest('.bub');if(!b||b.classList.contains('pop'))return;ding();b.classList.add('pop');n++;
-   $('#bsay').textContent=`Bụp! ${n} bong bóng 🎈`;if(n%10===0){addStar();bsay('Bé chọc được nhiều bong bóng quá! Giỏi quá!')}};
-  for(let i=0;i<4;i++)setTimeout(spawn,i*400);bubT=setInterval(spawn,900);bsay('Bé chọc bong bóng nào!')},
- peek(){const set=shuf(ANI).slice(0,6);let open=0;
-  bs.innerHTML='<div class="big">'+set.map((a,i)=>`<button class="cloud" data-i="${i}" aria-label="Đám mây">☁️</button>`).join('')+'</div><div class="row" style="justify-content:center;margin-top:14px"><button class="btn main" data-again="1">🔄 Chơi lại</button></div>';
-  bs.onclick=e=>{if(e.target.closest('[data-again]')){BM.peek();return}const b=e.target.closest('button[data-i]');if(!b)return;const a=set[+b.dataset.i];hop(b);
-   if(!b.classList.contains('cloud')){ding();bsay(`${a[1]} kêu ${a[2]}!`);return}
-   b.classList.remove('cloud');b.innerHTML=`${a[0]}<span>${a[1].replace('Con ','')}</span>`;A();yay();bsay(`Ú òa! ${a[1]}!`);
-   if(++open===set.length){addStar();confetti()}};
-  bsay('Có gì sau đám mây nhỉ? Bé chạm xem!')},
- colors(){const C=BC,S=BSH;
-  const round=()=>{let items,q;
-   if(Math.random()<.55){items=shuf(C).slice(0,2).map(c=>({k:c[0],say:'màu '+c[0],h:`<span style="width:85%;height:85%;border-radius:50%;background:${c[1]};display:block;box-shadow:0 6px 0 rgba(0,0,0,.15)"></span>`}))}
-   else{const col=pick(C)[1];items=shuf(S).slice(0,2).map(s=>({k:s[0],say:'hình '+s[0],h:`<span style="font-size:clamp(110px,24vw,180px);color:${col};line-height:1">${s[1]}</span>`}))}
-   const ans=items[0];q=`Đâu là ${ans.say}?`;
-   bs.innerHTML=`<div class="bigq">${q}</div><div class="two">${shuf(items).map(it=>`<button data-k="${it.k}" aria-label="${it.say}">${it.h}</button>`).join('')}</div>`;
-   bsay(q);
-   bs.onclick=e=>{const b=e.target.closest('button[data-k]');if(!b)return;const it=items.find(x=>x.k===b.dataset.k);
-    if(it===ans){b.classList.add('ok');A();yay();addStar();bsay('Đúng rồi!',`Đây là ${it.say}!`);bs.onclick=null;setTimeout(()=>{if(bMode==='colors')round()},2400)}
-    else{hop(b);ding();bsay(`Đây là ${it.say}.`,`Bé tìm ${ans.say} nhé!`)}}};
-  round()},
- pads(){const P=[['C5','#ff595e','🐶'],['D5','#ff924c','🐱'],['E5','#ffca3a','🐥'],['G5','#8ac926','🐸'],['A5','#1982c4','🐳']];
-  bs.innerHTML='<div class="pads">'+P.map(p=>`<button data-n="${p[0]}" style="--c:${p[1]}" aria-label="${SOL[p[0][0]]}">${p[2]}</button>`).join('')+'</div>';
-  bs.onclick=e=>{const b=e.target.closest('button[data-n]');if(!b)return;A();playNote(b.dataset.n);b.classList.add('on');setTimeout(()=>b.classList.remove('on'),150);$('#bsay').textContent=SOL[b.dataset.n[0]]+' 🎵'};
-  bsay('Bé gõ đàn nào! Bấm đâu cũng hay.')},
- body(){const B=BB;
-  bs.innerHTML=tiles(B,x=>x[1]);
-  bs.onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=B[+b.dataset.i];hop(b);ding();bsay(bodyPh(x))};
-  bsay('Bé chạm vào hình nhé!')}
-};
-function babyMode(m){bMode=m;clearInterval(bubT);bs.onclick=null;$$('#bmodes button').forEach(b=>b.classList.toggle('sel',b.dataset.m===m));BM[m]()}
-$('#bmodes').onclick=e=>{const b=e.target.closest('button');if(b){A();babyMode(b.dataset.m)}};
-inits.baby=()=>babyMode('animals');
-
-/* ---------- Math ---------- */
-const FR=['🍎','🍌','🍓','🐟','🐥','⭐','🚗','🎈','🐞','🌸','🍪','🐸'];
-let mLv=1,mAns=0;
-const grp=(e,n,x=0)=>`<span class="grp">${Array.from({length:n},(_,i)=>`<span class="${i>=n-x?'x':''}">${e}</span>`).join('')}</span>`;
-function options(ans,box,cb){const s=new Set([ans]);while(s.size<3){const v=ans+rnd(-3,3);if(v>=0&&v!==ans)s.add(v)}
-  box.innerHTML=shuf([...s]).map(v=>`<button class="opt" data-v="${v}">${v}</button>`).join('');box.onclick=e=>{const b=e.target.closest('.opt');if(b&&!b.disabled)cb(b,+b.dataset.v===ans)}}
-function mathQ(){const e=pick(FR);let q,v='',ans;const r=Math.random();
-  if(mLv===1){ans=rnd(1,5);q=`Có bao nhiêu ${e}?`;v=grp(e,ans)}
-  else if(mLv===2){if(r<.35){ans=rnd(4,10);q=`Bé đếm xem có mấy ${e}?`;v=grp(e,ans)}else{const a=rnd(1,5),b=rnd(1,5);ans=a+b;q=`${a} + ${b} = ?`;v=grp(e,a)+'<b class="op">+</b>'+grp(e,b)}}
-  else{if(r<.5){const a=rnd(3,10),b=rnd(2,10);ans=a+b;q=`${a} + ${b} = ?`;v=grp(e,a)+'<b class="op">+</b>'+grp(e,b)}else{const a=rnd(5,15),b=rnd(1,a-1);ans=a-b;q=`${a} − ${b} = ?`;v=grp(e,a,b)}}
-  $('#mq').textContent=q;$('#mv').innerHTML=v;$('#mf').textContent='';
-  options(ans,$('#mo'),(b,ok)=>{if(ok){b.classList.add('good');$$('#mo .opt').forEach(x=>x.disabled=true);addStar();yay();const p=pick(PRAISE);$('#mf').textContent=p+' ⭐';speak(p);setTimeout(mathQ,1800)}else{b.classList.add('bad');b.disabled=true;oops();$('#mf').textContent='Bé đếm lại thử nhé! 👀';speak('Bé đếm lại thử nhé!')}})}
-$('#mlv').onclick=e=>{const b=e.target.closest('button');if(!b)return;mLv=+b.dataset.l;$$('#mlv button').forEach(x=>x.classList.toggle('sel',x===b));mathQ()};
-inits.math=mathQ;
-
-/* ---------- Letters ---------- */
-const LT=[['A','Áo','👕'],['Ă','Ăn','🍚'],['Â','Âm nhạc','🎵'],['B','Bóng','⚽'],['C','Cá','🐟'],['D','Dê','🐐'],['Đ','Đèn','💡'],['E','Em bé','👶'],['Ê','Ếch','🐸'],['G','Gà','🐔'],['H','Hoa','🌸'],['I','Im lặng','🤫'],['K','Kem','🍦'],['L','Lá','🍃'],['M','Mèo','🐱'],['N','Nấm','🍄'],['O','Ong','🐝'],['Ô','Ô','☂️'],['Ơ','Ớt','🌶️'],['P','Pin','🔋'],['Q','Quả','🍎'],['R','Rùa','🐢'],['S','Sao','⭐'],['T','Tàu','🚢'],['U','Ủng','👢'],['Ư','Ước mơ','🌠'],['V','Voi','🐘'],['X','Xe','🚗'],['Y','Yêu','❤️']];
-const LC=['#ff595e','#ff924c','#e8b400','#5fae1b','#1982c4','#6a4c93','#e0479e'];
-/* Giọng đọc: phát file mp3 giọng nữ tiếng Việt thu sẵn (audio/am_thanh.js); nếu thiếu thì dùng giọng tiếng Việt của máy, không có thì im lặng. */
-const AM=window.AM||{},vox=new Audio();let vq=[];
-function speak(...p){vq=flat(p).filter(Boolean);try{speechSynthesis.cancel()}catch(e){}vox.pause();nextV()}
-function nextV(){const t=vq.shift();if(!t)return;const f=AM[t];
-  if(f){vox.src=f;vox.onended=nextV;quiet(vox.play());return}
-  try{const v=speechSynthesis.getVoices().find(v=>/^vi/i.test(v.lang));if(!v){nextV();return}
-    const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.85;u.onend=nextV;speechSynthesis.speak(u)}catch(e){}}
-const LN={A:'a',Ă:'á',Â:'ớ',B:'bờ',C:'cờ',D:'dờ',Đ:'đờ',E:'e',Ê:'ê',G:'gờ',H:'hờ',I:'i',K:'ca',L:'lờ',M:'mờ',N:'nờ',O:'o',Ô:'ô',Ơ:'ơ',P:'pờ',Q:'quờ',R:'rờ',S:'sờ',T:'tờ',U:'u',Ư:'ư',V:'vờ',X:'xờ',Y:'i dài'};
-const lph=x=>`Chữ ${LN[x[0]]}. ${x[1]}!`,lq=x=>`${x[1]} bắt đầu bằng chữ gì?`;
-$('#abcGrid').innerHTML=LT.map((x,i)=>`<button data-i="${i}" style="background:${LC[i%7]}" aria-label="Chữ ${x[0]}">${x[0]}</button>`).join('');
-function showL(i){const[l,w,e]=LT[i];$('#bigL').innerHTML=`<span class="l">${l}</span><span class="e">${e}</span><span class="w2">${w}</span>`;speak(lph(LT[i]))}
-$('#abcGrid').onclick=e=>{const b=e.target.closest('button');if(b)showL(+b.dataset.i)};
-function abcQ(){const i=rnd(0,LT.length-1),[l,w,e]=LT[i];const opts=new Set([l]);while(opts.size<4)opts.add(pick(LT)[0]);
-  $('#aq').textContent=`“${w}” bắt đầu bằng chữ nào?`;$('#av').textContent=e;$('#af').textContent='';speak(lq(LT[i]));
-  $('#ao').innerHTML=shuf([...opts]).map(v=>`<button class="opt">${v}</button>`).join('');
-  $('#ao').onclick=ev=>{const b=ev.target.closest('.opt');if(!b||b.disabled)return;if(b.textContent===l){b.classList.add('good');$$('#ao .opt').forEach(x=>x.disabled=true);addStar();yay();$('#af').textContent=`${pick(PRAISE)} ${w} bắt đầu bằng chữ ${l}.`;speak('Đúng rồi!',lph(LT[i]));setTimeout(abcQ,3200)}else{b.classList.add('bad');b.disabled=true;oops();$('#af').textContent='Bé thử chữ khác nhé!';speak('Bé thử chữ khác nhé!')}}}
-$('#abcq').onclick=()=>{$('#abcGrid').hidden=true;$('#abcQuiz').hidden=false;abcQ()};
-$('#abcl').onclick=()=>{$('#abcGrid').hidden=false;$('#abcQuiz').hidden=true};
-
-/* ---------- Logic ---------- */
-const CAT={'con vật':['🐶','🐱','🐰','🐻','🦊','🐼','🐯','🐮'],'trái cây':['🍎','🍌','🍇','🍓','🍉','🍍','🍊','🍒'],'xe cộ':['🚗','🚌','🚲','✈️','🚀','🚂','🚁','🛵'],'quần áo':['👕','👗','👖','🧢','🧦','👟','🧥','🧤'],'đồ chơi':['🧸','🪀','🪁','⚽','🎲','🧩','🎯','🎈']};
-const PATS=['AB','AAB','ABB','ABC','AABB'];
-function logicQ(){$('#lf').textContent='';let ans,opts,q,v,ok,okS;
-  if(Math.random()<.55){const p=pick(PATS),pool=shuf(pick(Object.values(CAT))).slice(0,4),m={A:pool[0],B:pool[1],C:pool[2]};
-    const L=p.length*2+(p.length<3?2:1),seq=Array.from({length:L},(_,i)=>m[p[i%p.length]]);ans=m[p[L%p.length]];
-    opts=shuf([...new Set([m.A,m.B,p.includes('C')?m.C:pool[3],pool[2]])].slice(0,3));if(!opts.includes(ans))opts[0]=ans;opts=shuf(opts);
-    q='Hình nào tiếp theo?';v=seq.join(' ')+' <b class="op">❓</b>';ok=`${pick(PRAISE)} Bé đã tìm ra quy luật!`;okS=[ok.split(' Bé')[0],'Bé đã tìm ra quy luật!']}
-  else{const keys=shuf(Object.keys(CAT)),a=keys[0],b=keys[1],three=shuf(CAT[a]).slice(0,3);ans=pick(CAT[b]);opts=shuf([...three,ans]);
-    q='Cái nào không cùng nhóm?';v='';ok=`${pick(PRAISE)} ${ans} thuộc nhóm ${b}, còn lại là ${a}.`;okS=[ok.split(' '+ans)[0],`Đó là ${b}, còn lại là ${a}.`]}
-  $('#lq').textContent=q;$('#lv').innerHTML=v;speak(q);
-  $('#lo').innerHTML=opts.map(x=>`<button class="opt">${x}</button>`).join('');
-  $('#lo').onclick=e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;if(b.textContent===ans){b.classList.add('good');$$('#lo .opt').forEach(x=>x.disabled=true);addStar();yay();$('#lf').textContent=ok;speak(okS);setTimeout(logicQ,3500)}else{b.classList.add('bad');b.disabled=true;oops();$('#lf').textContent='Bé quan sát kỹ thêm chút nữa nhé! 🔍';speak('Bé quan sát kỹ thêm chút nữa nhé!')}}}
-inits.logic=logicQ;
-
-/* ---------- Memory ---------- */
-let flip=[],moves=0,got=0,lock=false;
-function memNew(){const set=shuf(flat(Object.values(CAT))).slice(0,6);const cards=shuf([...set,...set]);flip=[];moves=0;got=0;lock=false;$('#mmv').textContent='';
-  $('#mem').innerHTML=cards.map(c=>`<button data-c="${c}" aria-label="Thẻ úp">${c}</button>`).join('')}
-$('#mem').onclick=e=>{const b=e.target.closest('button');if(!b||lock||b.classList.contains('up')||b.classList.contains('got'))return;A();
-  b.classList.add('up');b.setAttribute('aria-label',b.dataset.c);tone(freq(flip.length?'G5':'C5'),.25,VO.box);flip.push(b);
-  if(flip.length===2){moves++;$('#mmv').textContent=`Số lượt: ${moves}`;const[x,y]=flip;
-    if(x.dataset.c===y.dataset.c){x.classList.add('got');y.classList.add('got');flip=[];got++;addStar();
-      if(got===6){confetti();yay();toast('Bé nhớ siêu giỏi! +3 ⭐');speak('Bé nhớ siêu giỏi!');addStar(3)}}
-    else{lock=true;setTimeout(()=>{x.classList.remove('up');y.classList.remove('up');x.setAttribute('aria-label','Thẻ úp');y.setAttribute('aria-label','Thẻ úp');flip=[];lock=false},900)}}};
-$('#mnew').onclick=memNew;inits.mem=memNew;
-
-/* ---------- Draw ---------- */
-const CH=['Vẽ một con cá biết bay 🐟✈️','Vẽ ngôi nhà của bé trên mặt trăng 🌙','Vẽ một con vật có 6 cái chân 🐞','Vẽ cầu vồng và thêm một màu mới mà bé nghĩ ra 🌈','Vẽ chiếc xe chạy bằng kẹo 🍬','Vẽ khuôn mặt đang cười thật tươi 😄','Vẽ khu vườn có cây ra quả là đồ chơi 🌳','Vẽ một chú robot giúp mẹ nấu cơm 🤖','Vẽ thời tiết hôm nay ở nhà bé ☀️🌧️','Vẽ bạn thân của bé và hai bạn đang chơi gì 🤝'];
-const PAL=['#ff595e','#ff924c','#ffca3a','#8ac926','#1982c4','#6a4c93','#f15bb5','#8b5a2b','#222222','#ffffff'];
-const ST=['⭐','❤️','🌸','🐱','🐶','🦋','☀️','🌈','🚗','🎈'];
-let pc=PAL[4],stamp=null,eraser=false,drawing=false,last=null;
-const cv=$('#cv'),cx=cv.getContext('2d');
-function clr(){cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height)}
-const chT=c=>c.slice(0,c.lastIndexOf(' '))+'!';
-function newChal(){const c=pick(CH);$('#chal').textContent='Đề vẽ: '+c;speak(chT(c))}
-$('#pal').innerHTML=PAL.map(c=>`<button data-c="${c}" style="background:${c}" aria-label="Màu ${c}"></button>`).join('');
-$('#stamps').innerHTML=ST.map(s=>`<button class="stamp" data-s="${s}" aria-label="Hình dán ${s}">${s}</button>`).join('');
-function selTool(){$$('#pal button').forEach(b=>b.classList.toggle('sel',!stamp&&!eraser&&b.dataset.c===pc));$$('.stamp').forEach(b=>b.classList.toggle('sel',b.dataset.s===stamp));$('#erase').classList.toggle('sel',eraser)}
-$('#pal').onclick=e=>{const b=e.target.closest('button');if(b){pc=b.dataset.c;stamp=null;eraser=false;selTool()}};
-$('#stamps').onclick=e=>{const b=e.target.closest('button');if(b){stamp=stamp===b.dataset.s?null:b.dataset.s;eraser=false;selTool()}};
-$('#erase').onclick=()=>{eraser=!eraser;stamp=null;selTool()};
-$('#clr').onclick=clr;$('#nchal').onclick=newChal;
-const pt=e=>{if(e.touches)e=e.touches[0]||e.changedTouches[0];const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height}};
-const [EV_D,EV_M,EV_U]=PE?['pointerdown','pointermove','pointerup']:['touchstart','touchmove','touchend'];
-cv.addEventListener(EV_D,e=>{e.preventDefault();const p=pt(e);
-  if(stamp){const s=+$('#bsz').value*4+30;cx.font=`${s}px serif`;cx.textAlign='center';cx.textBaseline='middle';cx.fillText(stamp,p.x,p.y);A();tone(freq('E5'),.2,VO.box);return}
-  drawing=true;last=p;if(PE)cv.setPointerCapture(e.pointerId);dot(p,p)});
-cv.addEventListener(EV_M,e=>{if(!drawing)return;e.preventDefault();const p=pt(e);dot(last,p);last=p});
-[EV_U,PE?'pointercancel':'touchcancel'].forEach(t=>cv.addEventListener(t,()=>drawing=false));
-function dot(a,b){cx.strokeStyle=eraser?'#fff':pc;cx.lineWidth=+$('#bsz').value*(eraser?2:1);cx.lineCap=cx.lineJoin='round';cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}
-inits.draw=()=>{clr();newChal();selTool()};
-
-/* ---------- Ideas ---------- */
-const QS=['Nếu con là một chú mèo biết bay, con sẽ bay đến đâu?','Một chiếc thìa có thể dùng để làm gì nữa ngoài ăn cơm? Con nghĩ ra 3 cách nhé!','Con hãy đặt tên cho một loại quả chưa ai thấy bao giờ.','Nếu mưa có màu, con muốn mưa màu gì? Vì sao?','Con tìm 3 thứ màu đỏ ở quanh nhà nào!','Nếu đồ chơi của con biết nói, chúng sẽ nói gì với con?','Con hãy nghĩ ra một bài hát chỉ dùng 3 nốt Đô, Rê, Mi.','Cái gì tròn tròn mà ăn được? Con kể thật nhiều nhé!','Nếu con được làm cô giáo một ngày, con sẽ dạy các bạn điều gì?','Con kể một câu chuyện có con voi, chiếc ô và cái bánh.','Vì sao lá cây có màu xanh? Con đoán thử xem!','Nếu con có một chiếc hộp thần kỳ, con muốn bỏ gì vào đó?','Con hãy bắt chước tiếng của 3 con vật mà con thích.','Mặt trời đi ngủ ở đâu nhỉ?'];
-const PR=['Thêm vào app trò chơi “Đố tai”: đàn phát một nốt, bé đoán đó là Đô, Rê hay Mi, đúng được sao thưởng.','Thêm 3 bài hát dân gian không có bản quyền vào mục Đàn piano, có chế độ hướng dẫn từng nốt như các bài hiện có.','Thêm mục “Học tiếng Anh”: con vật, màu sắc và số đếm 1–10, có hình và đọc phát âm.','Thêm trò “Ghép hình” 3×3 với hình con vật, phù hợp bé 4–6 tuổi, có âm thanh khen khi ghép xong.','Thêm mục “Xem đồng hồ”: bé kéo kim để học giờ đúng và giờ rưỡi.','Thêm bảng “Việc tốt mỗi ngày” (đánh răng, dọn đồ chơi, đọc sách), mỗi việc xong được một sticker.','Thêm hẹn giờ: sau 20 phút chơi, app nhắc bé nghỉ mắt và đứng dậy vận động 1 phút với bài tập vui.','Thêm trò “Kể chuyện tiếp”: app đưa ra 3 hình ngẫu nhiên, bé tự kể một câu chuyện nối chúng lại.','Cho app chào bé bằng tên: thêm ô để ba mẹ nhập tên bé và lưu lại.','Thêm cửa hàng sticker: bé dùng sao tích được để đổi lấy hình dán dùng trong mục Vẽ sáng tạo.'];
-function newQ(){const q=pick(QS);$('#qc').textContent=q;speak(q)}
-$('#nq').onclick=newQ;
-$('#prs').innerHTML=PR.map((p,i)=>`<div class="pr"><p id="p${i}">${p}</p><button class="btn" data-i="${i}">Chép</button></div>`).join('');
-$('#prs').onclick=async e=>{const b=e.target.closest('button');if(!b)return;const t=PR[+b.dataset.i];
-  try{await navigator.clipboard.writeText(t);b.textContent='Đã chép ✓'}catch(err){const r=document.createRange();r.selectNodeContents($('#p'+b.dataset.i));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Nhấn Ctrl+C'}
-  setTimeout(()=>b.textContent='Chép',1800)};
-inits.ideas=newQ;
-try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
-{const b=document.getElementById('boot');if(b)b.remove()}
-
-/* Mọi câu app đọc – tao_giong.py dùng hàm này để thu sẵn giọng đọc. Thêm câu mới thì thêm vào đây. */
-window.allPhrases=()=>{const col=[...BC.map(c=>'màu '+c[0]),...BSH.map(s=>'hình '+s[0])];
-  return[...new Set([...LT.map(lph),...LT.map(lq),'Đúng rồi!','Bé thử chữ khác nhé!',
-  ...ANI.map(a=>`${a[1]} kêu ${a[2]}!`),...ANI.map(a=>`Ú òa! ${a[1]}!`),
-  ...col.flatMap(x=>[`Đâu là ${x}?`,`Đây là ${x}!`,`Đây là ${x}.`,`Bé tìm ${x} nhé!`]),...BB.map(bodyPh),
-  'Bé chạm vào con vật nhé!','Bé chọc bong bóng nào!','Bé chọc được nhiều bong bóng quá! Giỏi quá!','Có gì sau đám mây nhỉ? Bé chạm xem!','Bé gõ đàn nào! Bấm đâu cũng hay.','Bé chạm vào hình nhé!',
-  ...PRAISE,'Bé đếm lại thử nhé!','Hình nào tiếp theo?','Cái nào không cùng nhóm?','Bé đã tìm ra quy luật!','Bé quan sát kỹ thêm chút nữa nhé!',
-  ...Object.keys(CAT).flatMap(b=>Object.keys(CAT).filter(a=>a!==b).map(a=>`Đó là ${b}, còn lại là ${a}.`)),
-  'Hoan hô! Bé đàn xong bài rồi!','Bé nhớ siêu giỏi!',...CH.map(chT),...QS])]};
+  var addStar = function addStar() {
+    var n = arguments.length > 0 && arguments[0] !== undefined ? arguments[0] : 1;
+    stars += n;
+    store.set('vbv-stars', stars);
+    $('#st').textContent = stars;
+  };
+  var toast = function toast(m) {
+    var t = $('#toast');
+    t.textContent = m;
+    t.classList.add('show');
+    clearTimeout(tt);
+    tt = setTimeout(function () {
+      return t.classList.remove('show');
+    }, 1400);
+  };
+  var confetti = function confetti() {
+    var _loop = function _loop() {
+      var s = document.createElement('span');
+      s.className = 'cf';
+      s.textContent = pick(['⭐', '🎉', '🌟', '🎈', '💖']);
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.animationDelay = Math.random() * .5 + 's';
+      document.body.appendChild(s);
+      setTimeout(function () {
+        return s.remove();
+      }, 2300);
+    };
+    for (var i = 0; i < 18; i++) {
+      _loop();
+    }
+  };
+  var A = function A() {
+    if (!ac) {
+      var C = window.AudioContext || window.webkitAudioContext;
+      if (!C) return null;
+      ac = new C();
+    }
+    if (ac.state !== 'running' && ac.resume) quiet(ac.resume());
+    return ac;
+  };
+  var unlock = function unlock() {
+    var a = A();
+    if (a) {
+      var s = a.createBufferSource();
+      s.buffer = a.createBuffer(1, 1, 22050);
+      s.connect(a.destination);
+      s.start(0);
+    }
+    if (!vox.src) {
+      vox.src = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=';
+      quiet(vox.play());
+    }
+  };
+  var tone = function tone(f, dur, v) {
+    var a = A();
+    if (!a) return;
+    var t = a.currentTime,
+      g = a.createGain();
+    g.connect(a.destination);
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(.5, t + .01);
+    g.gain.exponentialRampToValueAtTime(.001, t + dur);
+    v.p.forEach(function (_ref2) {
+      var _ref3 = _slicedToArray(_ref2, 3),
+        w = _ref3[0],
+        m = _ref3[1],
+        vol = _ref3[2];
+      var o = a.createOscillator(),
+        og = a.createGain();
+      o.type = w;
+      o.frequency.value = f * m;
+      og.gain.value = vol;
+      o.connect(og).connect(g);
+      o.start(t);
+      o.stop(t + dur + .05);
+    });
+  };
+  var yay = function yay() {
+    ['C5', 'E5', 'G5', 'C6'].forEach(function (n, i) {
+      return setTimeout(function () {
+        return tone(freq(n), .5, VO.box);
+      }, i * 90);
+    });
+  };
+  var oops = function oops() {
+    tone(196, .35, {
+      p: [['triangle', 1, .4]]
+    });
+  };
+  var show = function show(t) {
+    $$('nav button').forEach(function (b) {
+      return b.setAttribute('aria-selected', b.dataset.t === t);
+    });
+    $$('main section').forEach(function (s) {
+      return s.classList.toggle('on', s.id === t);
+    });
+    clearInterval(bubT);
+    if (t === 'baby' && inits.baby.done) babyMode(bMode);
+    if (inits[t] && !inits[t].done) {
+      inits[t]();
+      inits[t].done = 1;
+    }
+  };
+  var flash = function flash(n) {
+    var el = keyEl(n);
+    if (!el) return;
+    el.classList.add('on');
+    setTimeout(function () {
+      return el.classList.remove('on');
+    }, 200);
+  };
+  var bubble = function bubble(n) {
+    var b = $('#bubble');
+    if (n.includes('#')) {
+      b.textContent = '♯';
+      b.style.color = 'var(--ink)';
+    } else {
+      b.textContent = SOL[n[0]];
+      b.style.color = COL[n[0]];
+    }
+    b.classList.add('pop');
+    setTimeout(function () {
+      return b.classList.remove('pop');
+    }, 120);
+  };
+  var clearNext = function clearNext() {
+    $$('#kb .next').forEach(function (e) {
+      return e.classList.remove('next');
+    });
+  };
+  var drawSeq = function drawSeq() {
+    var q = $('#seq');
+    if (!song) {
+      q.innerHTML = '';
+      return;
+    }
+    q.innerHTML = song.n.map(function (x, i) {
+      return "<span style=\"--c:".concat(COL[x.n[0]], "\" class=\"").concat(i < pos ? 'done' : i === pos ? 'cur' : '', "\">").concat(SOL[x.n[0]], "</span>");
+    }).join('');
+    clearNext();
+    if (pos < song.n.length) keyEl(song.n[pos].n).classList.add('next');
+  };
+  var pickSong = function pickSong(i) {
+    stopDemo();
+    song = SONGS[i];
+    pos = 0;
+    $$('.song').forEach(function (b) {
+      return b.classList.toggle('sel', +b.dataset.i === i);
+    });
+    drawSeq();
+    say("B\xE0i \u201C".concat(song.t, "\u201D. B\u1EA5m Nghe m\u1EABu, r\u1ED3i b\u1EA5m theo ng\xF3n tay \uD83D\uDC47 nh\xE9!"));
+  };
+  var stopDemo = function stopDemo() {
+    demoT.forEach(clearTimeout);
+    demoT = [];
+  };
+  var playSeq = function playSeq(list, unit, done) {
+    stopDemo();
+    var t = 0;
+    list.forEach(function (x) {
+      demoT.push(setTimeout(function () {
+        playNote(x.n, x.l);
+        flash(x.n);
+        bubble(x.n);
+      }, t));
+      t += x.l * unit;
+    });
+    if (done) demoT.push(setTimeout(done, t + 200));
+  };
+  var press = function press(n) {
+    A();
+    playNote(n);
+    flash(n);
+    bubble(n);
+    if (recOn) recArr.push({
+      n: n,
+      t: performance.now() - recT0
+    });
+    if (!song || demoT.length && pos === 0 && $('#kb .next') === null) return;
+    if (pos >= song.n.length) return;
+    var want = song.n[pos].n;
+    if (n === want) {
+      pos++;
+      drawSeq();
+      if (pos === song.n.length) {
+        addStar(3);
+        confetti();
+        setTimeout(yay, 300);
+        toast('Bé đàn xong bài! +3 ⭐');
+        setTimeout(function () {
+          return speak('Hoan hô! Bé đàn xong bài rồi!');
+        }, 900);
+        say("Hoan h\xF4! B\xE9 \u0111\xE3 \u0111\xE0n xong \u201C".concat(song.t, "\u201D. B\u1EA5m Ch\u01A1i l\u1EA1i t\u1EEB \u0111\u1EA7u ho\u1EB7c ch\u1ECDn b\xE0i kh\xE1c nh\xE9."));
+      } else if (pos % 8 === 0) say(pick(PRAISE) + ' Tiếp tục nào!');
+    } else {
+      var el = keyEl(want);
+      el.classList.remove('shake');
+      void el.offsetWidth;
+      el.classList.add('shake');
+      say("G\u1EA7n \u0111\xFAng r\u1ED3i! B\xE9 t\xECm ph\xEDm ".concat(SOL[want[0]], " m\xE0u ").concat('đỏ cam vàng xanh-lá xanh-dương tím hồng'.split(' ')['CDEFGAB'.indexOf(want[0])].replace('-', ' '), " c\xF3 ng\xF3n tay \uD83D\uDC47 nh\xE9."));
+    }
+  };
+  var hop = function hop(b) {
+    b.classList.remove('hop');
+    void b.offsetWidth;
+    b.classList.add('hop');
+  };
+  var babyMode = function babyMode(m) {
+    bMode = m;
+    clearInterval(bubT);
+    bs.onclick = null;
+    $$('#bmodes button').forEach(function (b) {
+      return b.classList.toggle('sel', b.dataset.m === m);
+    });
+    BM[m]();
+  };
+  var options = function options(ans, box, cb) {
+    var s = new Set([ans]);
+    while (s.size < 3) {
+      var v = ans + rnd(-3, 3);
+      if (v >= 0 && v !== ans) s.add(v);
+    }
+    box.innerHTML = shuf(_toConsumableArray(s)).map(function (v) {
+      return "<button class=\"opt\" data-v=\"".concat(v, "\">").concat(v, "</button>");
+    }).join('');
+    box.onclick = function (e) {
+      var b = e.target.closest('.opt');
+      if (b && !b.disabled) cb(b, +b.dataset.v === ans);
+    };
+  };
+  var _mathQ = function mathQ() {
+    var e = pick(FR);
+    var q,
+      v = '',
+      ans;
+    var r = Math.random();
+    if (mLv === 1) {
+      ans = rnd(1, 5);
+      q = "C\xF3 bao nhi\xEAu ".concat(e, "?");
+      v = grp(e, ans);
+    } else if (mLv === 2) {
+      if (r < .35) {
+        ans = rnd(4, 10);
+        q = "B\xE9 \u0111\u1EBFm xem c\xF3 m\u1EA5y ".concat(e, "?");
+        v = grp(e, ans);
+      } else {
+        var a = rnd(1, 5),
+          b = rnd(1, 5);
+        ans = a + b;
+        q = "".concat(a, " + ").concat(b, " = ?");
+        v = grp(e, a) + '<b class="op">+</b>' + grp(e, b);
+      }
+    } else {
+      if (r < .5) {
+        var _a = rnd(3, 10),
+          _b = rnd(2, 10);
+        ans = _a + _b;
+        q = "".concat(_a, " + ").concat(_b, " = ?");
+        v = grp(e, _a) + '<b class="op">+</b>' + grp(e, _b);
+      } else {
+        var _a2 = rnd(5, 15),
+          _b2 = rnd(1, _a2 - 1);
+        ans = _a2 - _b2;
+        q = "".concat(_a2, " \u2212 ").concat(_b2, " = ?");
+        v = grp(e, _a2, _b2);
+      }
+    }
+    $('#mq').textContent = q;
+    $('#mv').innerHTML = v;
+    $('#mf').textContent = '';
+    options(ans, $('#mo'), function (b, ok) {
+      if (ok) {
+        b.classList.add('good');
+        $$('#mo .opt').forEach(function (x) {
+          return x.disabled = true;
+        });
+        addStar();
+        yay();
+        var p = pick(PRAISE);
+        $('#mf').textContent = p + ' ⭐';
+        speak(p);
+        setTimeout(_mathQ, 1800);
+      } else {
+        b.classList.add('bad');
+        b.disabled = true;
+        oops();
+        $('#mf').textContent = 'Bé đếm lại thử nhé! 👀';
+        speak('Bé đếm lại thử nhé!');
+      }
+    });
+  };
+  var speak = function speak() {
+    for (var _len2 = arguments.length, p = new Array(_len2), _key2 = 0; _key2 < _len2; _key2++) {
+      p[_key2] = arguments[_key2];
+    }
+    vq = flat(p).filter(Boolean);
+    try {
+      speechSynthesis.cancel();
+    } catch (e) {}
+    vox.pause();
+    _nextV();
+  };
+  var _nextV = function nextV() {
+    var t = vq.shift();
+    if (!t) return;
+    var f = AM[t];
+    if (f) {
+      vox.src = f;
+      vox.onended = _nextV;
+      quiet(vox.play());
+      return;
+    }
+    try {
+      var v = speechSynthesis.getVoices().find(function (v) {
+        return /^vi/i.test(v.lang);
+      });
+      if (!v) {
+        _nextV();
+        return;
+      }
+      var u = new SpeechSynthesisUtterance(t);
+      u.voice = v;
+      u.lang = v.lang;
+      u.rate = .85;
+      u.onend = _nextV;
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  };
+  var showL = function showL(i) {
+    var _LT$i = _slicedToArray(LT[i], 3),
+      l = _LT$i[0],
+      w = _LT$i[1],
+      e = _LT$i[2];
+    $('#bigL').innerHTML = "<span class=\"l\">".concat(l, "</span><span class=\"e\">").concat(e, "</span><span class=\"w2\">").concat(w, "</span>");
+    speak(lph(LT[i]));
+  };
+  var _abcQ = function abcQ() {
+    var i = rnd(0, LT.length - 1),
+      _LT$i2 = _slicedToArray(LT[i], 3),
+      l = _LT$i2[0],
+      w = _LT$i2[1],
+      e = _LT$i2[2];
+    var opts = new Set([l]);
+    while (opts.size < 4) opts.add(pick(LT)[0]);
+    $('#aq').textContent = "\u201C".concat(w, "\u201D b\u1EAFt \u0111\u1EA7u b\u1EB1ng ch\u1EEF n\xE0o?");
+    $('#av').textContent = e;
+    $('#af').textContent = '';
+    speak(lq(LT[i]));
+    $('#ao').innerHTML = shuf(_toConsumableArray(opts)).map(function (v) {
+      return "<button class=\"opt\">".concat(v, "</button>");
+    }).join('');
+    $('#ao').onclick = function (ev) {
+      var b = ev.target.closest('.opt');
+      if (!b || b.disabled) return;
+      if (b.textContent === l) {
+        b.classList.add('good');
+        $$('#ao .opt').forEach(function (x) {
+          return x.disabled = true;
+        });
+        addStar();
+        yay();
+        $('#af').textContent = "".concat(pick(PRAISE), " ").concat(w, " b\u1EAFt \u0111\u1EA7u b\u1EB1ng ch\u1EEF ").concat(l, ".");
+        speak('Đúng rồi!', lph(LT[i]));
+        setTimeout(_abcQ, 3200);
+      } else {
+        b.classList.add('bad');
+        b.disabled = true;
+        oops();
+        $('#af').textContent = 'Bé thử chữ khác nhé!';
+        speak('Bé thử chữ khác nhé!');
+      }
+    };
+  };
+  var _logicQ = function logicQ() {
+    $('#lf').textContent = '';
+    var ans, opts, q, v, ok, okS;
+    if (Math.random() < .55) {
+      var p = pick(PATS),
+        pool = shuf(pick(Object.values(CAT))).slice(0, 4),
+        m = {
+          A: pool[0],
+          B: pool[1],
+          C: pool[2]
+        };
+      var L = p.length * 2 + (p.length < 3 ? 2 : 1),
+        seq = Array.from({
+          length: L
+        }, function (_, i) {
+          return m[p[i % p.length]];
+        });
+      ans = m[p[L % p.length]];
+      opts = shuf(_toConsumableArray(new Set([m.A, m.B, p.includes('C') ? m.C : pool[3], pool[2]])).slice(0, 3));
+      if (!opts.includes(ans)) opts[0] = ans;
+      opts = shuf(opts);
+      q = 'Hình nào tiếp theo?';
+      v = seq.join(' ') + ' <b class="op">❓</b>';
+      ok = "".concat(pick(PRAISE), " B\xE9 \u0111\xE3 t\xECm ra quy lu\u1EADt!");
+      okS = [ok.split(' Bé')[0], 'Bé đã tìm ra quy luật!'];
+    } else {
+      var keys = shuf(Object.keys(CAT)),
+        a = keys[0],
+        b = keys[1],
+        three = shuf(CAT[a]).slice(0, 3);
+      ans = pick(CAT[b]);
+      opts = shuf([].concat(_toConsumableArray(three), [ans]));
+      q = 'Cái nào không cùng nhóm?';
+      v = '';
+      ok = "".concat(pick(PRAISE), " ").concat(ans, " thu\u1ED9c nh\xF3m ").concat(b, ", c\xF2n l\u1EA1i l\xE0 ").concat(a, ".");
+      okS = [ok.split(' ' + ans)[0], "\u0110\xF3 l\xE0 ".concat(b, ", c\xF2n l\u1EA1i l\xE0 ").concat(a, ".")];
+    }
+    $('#lq').textContent = q;
+    $('#lv').innerHTML = v;
+    speak(q);
+    $('#lo').innerHTML = opts.map(function (x) {
+      return "<button class=\"opt\">".concat(x, "</button>");
+    }).join('');
+    $('#lo').onclick = function (e) {
+      var b = e.target.closest('.opt');
+      if (!b || b.disabled) return;
+      if (b.textContent === ans) {
+        b.classList.add('good');
+        $$('#lo .opt').forEach(function (x) {
+          return x.disabled = true;
+        });
+        addStar();
+        yay();
+        $('#lf').textContent = ok;
+        speak(okS);
+        setTimeout(_logicQ, 3500);
+      } else {
+        b.classList.add('bad');
+        b.disabled = true;
+        oops();
+        $('#lf').textContent = 'Bé quan sát kỹ thêm chút nữa nhé! 🔍';
+        speak('Bé quan sát kỹ thêm chút nữa nhé!');
+      }
+    };
+  };
+  var memNew = function memNew() {
+    var set = shuf(flat(Object.values(CAT))).slice(0, 6);
+    var cards = shuf([].concat(_toConsumableArray(set), _toConsumableArray(set)));
+    flip = [];
+    moves = 0;
+    got = 0;
+    lock = false;
+    $('#mmv').textContent = '';
+    $('#mem').innerHTML = cards.map(function (c) {
+      return "<button data-c=\"".concat(c, "\" aria-label=\"Th\u1EBB \xFAp\">").concat(c, "</button>");
+    }).join('');
+  };
+  var clr = function clr() {
+    cx.fillStyle = '#fff';
+    cx.fillRect(0, 0, cv.width, cv.height);
+  };
+  var newChal = function newChal() {
+    var c = pick(CH);
+    $('#chal').textContent = 'Đề vẽ: ' + c;
+    speak(chT(c));
+  };
+  var selTool = function selTool() {
+    $$('#pal button').forEach(function (b) {
+      return b.classList.toggle('sel', !stamp && !eraser && b.dataset.c === pc);
+    });
+    $$('.stamp').forEach(function (b) {
+      return b.classList.toggle('sel', b.dataset.s === stamp);
+    });
+    $('#erase').classList.toggle('sel', eraser);
+  };
+  var dot = function dot(a, b) {
+    cx.strokeStyle = eraser ? '#fff' : pc;
+    cx.lineWidth = +$('#bsz').value * (eraser ? 2 : 1);
+    cx.lineCap = cx.lineJoin = 'round';
+    cx.beginPath();
+    cx.moveTo(a.x, a.y);
+    cx.lineTo(b.x, b.y);
+    cx.stroke();
+  };
+  var newQ = function newQ() {
+    var q = pick(QS);
+    $('#qc').textContent = q;
+    speak(q);
+  };
+  var $ = function $(s) {
+      return document.querySelector(s);
+    },
+    $$ = function $$(s) {
+      return Array.prototype.slice.call(document.querySelectorAll(s));
+    };
+  var rnd = function rnd(a, b) {
+      return a + Math.floor(Math.random() * (b - a + 1));
+    },
+    pick = function pick(a) {
+      return a[Math.floor(Math.random() * a.length)];
+    };
+  var shuf = function shuf(a) {
+    a = _toConsumableArray(a);
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var _ref = [a[j], a[i]];
+      a[i] = _ref[0];
+      a[j] = _ref[1];
+    }
+    return a;
+  };
+  var store = {
+    get: function get(k, d) {
+      try {
+        var v = localStorage.getItem(k);
+        return v == null ? d : JSON.parse(v);
+      } catch (e) {
+        return d;
+      }
+    },
+    set: function set(k, v) {
+      try {
+        localStorage.setItem(k, JSON.stringify(v));
+      } catch (e) {}
+    }
+  };
+  var stars = store.get('vbv-stars', 0);
+  $('#st').textContent = stars;
+  var PRAISE = ['Giỏi quá!', 'Tuyệt vời!', 'Bé thông minh ghê!', 'Đúng rồi!', 'Hoan hô!', 'Xuất sắc!'];
+  var tt;
+  var flat = function flat(a) {
+      return [].concat.apply([], a);
+    },
+    quiet = function quiet(p) {
+      if (p && p["catch"]) p["catch"](function () {});
+    },
+    PE = !!window.PointerEvent;
+  var ac;
+  ['touchend', 'click'].forEach(function (t) {
+    return document.addEventListener(t, unlock, true);
+  });
+  var PC = {
+    C: 0,
+    'C#': 1,
+    D: 2,
+    'D#': 3,
+    E: 4,
+    F: 5,
+    'F#': 6,
+    G: 7,
+    'G#': 8,
+    A: 9,
+    'A#': 10,
+    B: 11
+  };
+  var freq = function freq(n) {
+    var m = n.match(/^([A-G]#?)(\d)$/);
+    return 440 * Math.pow(2, (12 * (+m[2] + 1) + PC[m[1]] - 69) / 12);
+  };
+  var inst = 'piano';
+  var VO = {
+    piano: {
+      p: [['triangle', 1, .5], ['sine', 2, .15], ['sine', 3, .05]],
+      d: 1.3
+    },
+    box: {
+      p: [['sine', 1, .45], ['sine', 4, .1]],
+      d: .7
+    },
+    organ: {
+      p: [['sine', 1, .3], ['sine', 2, .2], ['square', 1, .03]],
+      d: .9
+    }
+  };
+  var playNote = function playNote(n) {
+    var len = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : 1;
+    return tone(freq(n), VO[inst].d * Math.max(.6, len), VO[inst]);
+  };
+  var inits = {};
+  $('#tabs').addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (b) show(b.dataset.t);
+  });
+  var SOL = {
+    C: 'Đô',
+    D: 'Rê',
+    E: 'Mi',
+    F: 'Fa',
+    G: 'Sol',
+    A: 'La',
+    B: 'Si'
+  };
+  var COL = {
+    C: '#ff595e',
+    D: '#ff924c',
+    E: '#e8b400',
+    F: '#5fae1b',
+    G: '#1982c4',
+    A: '#6a4c93',
+    B: '#e0479e'
+  };
+  var KEYS = {
+    a: 'C4',
+    s: 'D4',
+    d: 'E4',
+    f: 'F4',
+    g: 'G4',
+    h: 'A4',
+    j: 'B4',
+    q: 'C5',
+    w: 'D5',
+    e: 'E5',
+    r: 'F5',
+    t: 'G5',
+    y: 'A5',
+    u: 'B5'
+  };
+  var KEYOF = {};
+  Object.keys(KEYS).forEach(function (k) {
+    return KEYOF[KEYS[k]] = k.toUpperCase();
+  });
+  var WH = [];
+  [4, 5].forEach(function (o) {
+    return 'CDEFGAB'.split('').forEach(function (l) {
+      return WH.push(l + o);
+    });
+  });
+  var kb = $('#kb');
+  kb.innerHTML = WH.map(function (n) {
+    return "<button class=\"w\" data-n=\"".concat(n, "\" style=\"--c:").concat(COL[n[0]], "\" aria-label=\"").concat(SOL[n[0]]).concat(n[1] === '5' ? ' cao' : '', "\"><i>").concat(SOL[n[0]], "</i><small>").concat(KEYOF[n], "</small></button>");
+  }).join('') + WH.map(function (n, i) {
+    return 'CDFGA'.includes(n[0]) ? "<button class=\"b\" data-n=\"".concat(n[0], "#").concat(n[1], "\" style=\"left:").concat((i + 1) / 14 * 100, "%\" aria-label=\"Ph\xEDm \u0111en\"></button>") : '';
+  }).join('');
+  $('#legend').innerHTML = 'CDEFGAB'.split('').map(function (l) {
+    return "<span style=\"background:".concat(COL[l], "\">").concat(SOL[l], "</span>");
+  }).join('');
+  var keyEl = function keyEl(n) {
+    return kb.querySelector("[data-n=\"".concat(n, "\"]"));
+  };
+  var say = function say(m) {
+    return $('#msg').textContent = m;
+  };
+  var SONGS = [{
+    t: 'Ngôi sao nhỏ',
+    e: '⭐',
+    lv: 'Dễ',
+    s: 'C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2 G4 G4 F4 F4 E4 E4 D4:2 G4 G4 F4 F4 E4 E4 D4:2 C4 C4 G4 G4 A4 A4 G4:2 F4 F4 E4 E4 D4 D4 C4:2'
+  }, {
+    t: 'Chú cừu nhỏ',
+    e: '🐑',
+    lv: 'Dễ',
+    s: 'E4 D4 C4 D4 E4 E4 E4:2 D4 D4 D4:2 E4 G4 G4:2 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4:3'
+  }, {
+    t: 'Đô Rê Mi lên xuống',
+    e: '🪜',
+    lv: 'Dễ',
+    s: 'C4 D4 E4 F4 G4 A4 B4 C5:2 C5 B4 A4 G4 F4 E4 D4 C4:2'
+  }, {
+    t: 'Kìa con bướm vàng',
+    e: '🦋',
+    lv: 'Vừa',
+    s: 'G4 A4 B4 G4 G4 A4 B4 G4 B4 C5 D5:2 B4 C5 D5:2 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 G4 D4 G4:2 G4 D4 G4:2'
+  }, {
+    t: 'Mừng sinh nhật',
+    e: '🎂',
+    lv: 'Vừa',
+    s: 'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2 G4:.75 G4:.25 G5 E5 C5 B4 A4:2 F5:.75 F5:.25 E5 C5 D5 C5:2'
+  }, {
+    t: 'Khúc ca niềm vui',
+    e: '🎉',
+    lv: 'Khó',
+    s: 'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2'
+  }].map(function (s) {
+    return Object.assign({}, s, {
+      n: s.s.split(' ').map(function (x) {
+        var _x$split = x.split(':'),
+          _x$split2 = _slicedToArray(_x$split, 2),
+          a = _x$split2[0],
+          b = _x$split2[1];
+        return {
+          n: a,
+          l: b ? +b : 1
+        };
+      })
+    });
+  });
+  $('#songs').innerHTML = SONGS.map(function (s, i) {
+    return "<button class=\"song\" data-i=\"".concat(i, "\"><span class=\"e\">").concat(s.e, "</span><b>").concat(s.t, "</b><em>").concat(s.lv, " \xB7 ").concat(s.n.length, " n\u1ED1t</em></button>");
+  }).join('');
+  var song = null,
+    pos = 0,
+    demoT = [],
+    recOn = false,
+    recArr = [],
+    recT0 = 0;
+  $('#songs').addEventListener('click', function (e) {
+    var b = e.target.closest('.song');
+    if (b) {
+      A();
+      pickSong(+b.dataset.i);
+    }
+  });
+  $('#demo').onclick = function () {
+    A();
+    if (!song) pickSong(0);
+    say('Bé nghe thật kỹ nhé… 🎧');
+    clearNext();
+    playSeq(song.n, 450, function () {
+      drawSeq();
+      say('Đến lượt bé! Bấm phím có ngón tay 👇');
+    });
+  };
+  $('#restart').onclick = function () {
+    if (song) {
+      stopDemo();
+      pos = 0;
+      drawSeq();
+      say('Mình chơi lại từ đầu nhé!');
+    }
+  };
+  $('#free').onclick = function () {
+    stopDemo();
+    song = null;
+    pos = 0;
+    $$('.song').forEach(function (b) {
+      return b.classList.remove('sel');
+    });
+    clearNext();
+    drawSeq();
+    say('Chơi tự do! Bé bấm phím nào cũng được — thử nghĩ ra một giai điệu nhé.');
+  };
+  $('#rec').onclick = function () {
+    A();
+    recOn = !recOn;
+    if (recOn) {
+      recArr = [];
+      recT0 = performance.now();
+      $('#rec').textContent = '⏹ Dừng ghi';
+      $('#rec').classList.add('sel');
+      say('Đang ghi… bé đàn bài của mình đi!');
+    } else {
+      $('#rec').textContent = '⏺ Ghi bài của bé';
+      $('#rec').classList.remove('sel');
+      $('#replay').disabled = !recArr.length;
+      if (recArr.length) {
+        addStar();
+        say("B\xE9 \u0111\xE3 s\xE1ng t\xE1c ".concat(recArr.length, " n\u1ED1t! B\u1EA5m Nghe l\u1EA1i nh\xE9."));
+      }
+    }
+  };
+  $('#replay').onclick = function () {
+    stopDemo();
+    recArr.forEach(function (x) {
+      return demoT.push(setTimeout(function () {
+        playNote(x.n);
+        flash(x.n);
+        bubble(x.n);
+      }, x.t));
+    });
+    say('Bài hát của bé đây! 🎶');
+  };
+  $('#inst').onchange = function (e) {
+    inst = e.target.value;
+    playNote('C5');
+  };
+  (PE ? ['pointerdown'] : ['touchstart', 'mousedown']).forEach(function (t) {
+    return kb.addEventListener(t, function (e) {
+      var b = e.target.closest('[data-n]');
+      if (b) {
+        e.preventDefault();
+        press(b.dataset.n);
+      }
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!$('#piano').classList.contains('on')) return;
+    if (/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    var n = KEYS[e.key.toLowerCase()];
+    if (n) {
+      e.preventDefault();
+      press(n);
+    }
+  });
+  var bs = $('#bs'),
+    bsay = function bsay() {
+      for (var _len = arguments.length, p = new Array(_len), _key = 0; _key < _len; _key++) {
+        p[_key] = arguments[_key];
+      }
+      $('#bsay').textContent = p.join(' ');
+      speak(p);
+    };
+  var BC = [['đỏ', '#ff3b3b'], ['vàng', '#ffd000'], ['xanh dương', '#1e88e5'], ['xanh lá', '#43a047'], ['cam', '#ff8a00'], ['tím', '#8e44ad'], ['hồng', '#ff5fa2']];
+  var BSH = [['tròn', '●'], ['vuông', '■'], ['tam giác', '▲'], ['ngôi sao', '★']];
+  var BB = [['👀', 'Đôi mắt'], ['👃', 'Cái mũi'], ['👂', 'Cái tai'], ['👄', 'Cái miệng'], ['✋', 'Bàn tay'], ['🦶', 'Bàn chân'], ['💪', 'Cánh tay'], ['🦷', 'Cái răng']];
+  var bodyPh = function bodyPh(x) {
+    return "".concat(x[1], "! B\xE9 ch\u1EC9 v\xE0o ").concat(x[1].toLowerCase(), " c\u1EE7a b\xE9 n\xE0o!");
+  };
+  var PENTA = ['C5', 'D5', 'E5', 'G5', 'A5', 'C6'];
+  var ANI = [['🐶', 'Con chó', 'gâu gâu'], ['🐱', 'Con mèo', 'meo meo'], ['🐮', 'Con bò', 'ùm bò'], ['🐷', 'Con heo', 'ụt ịt'], ['🐔', 'Con gà', 'ò ó o'], ['🦆', 'Con vịt', 'cạp cạp'], ['🐸', 'Con ếch', 'ộp ộp'], ['🐑', 'Con cừu', 'be be'], ['🐝', 'Con ong', 'vo ve'], ['🦁', 'Con sư tử', 'gừ gừ']];
+  var bubT = null,
+    bMode = 'animals';
+  var ding = function ding() {
+    A();
+    tone(freq(pick(PENTA)), .35, VO.box);
+  };
+  var tiles = function tiles(list, lab) {
+    return '<div class="big">' + list.map(function (x, i) {
+      return "<button data-i=\"".concat(i, "\" aria-label=\"").concat(x[1], "\">").concat(x[0], "<span>").concat(lab(x), "</span></button>");
+    }).join('') + '</div>';
+  };
+  var BM = {
+    animals: function animals() {
+      bs.innerHTML = tiles(ANI, function (a) {
+        return a[1].replace('Con ', '');
+      });
+      bs.onclick = function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        var a = ANI[+b.dataset.i];
+        hop(b);
+        ding();
+        bsay("".concat(a[1], " k\xEAu ").concat(a[2], "!"));
+      };
+      bsay('Bé chạm vào con vật nhé!');
+    },
+    bubbles: function bubbles() {
+      bs.innerHTML = '';
+      var n = 0;
+      var spawn = function spawn() {
+        if (bMode !== 'bubbles') return;
+        var b = document.createElement('button');
+        b.className = 'bub';
+        b.style.cssText = "--s:".concat(rnd(80, 130), "px;--c:").concat(pick(PAL.slice(0, 7)), ";--d:").concat(rnd(5, 9), "s;left:").concat(rnd(0, 85), "%");
+        b.setAttribute('aria-label', 'Bong bóng');
+        if (Math.random() < .4) b.textContent = pick(['⭐', '🐟', '🐥', '🌸']);
+        b.addEventListener('animationend', function () {
+          return b.remove();
+        });
+        bs.appendChild(b);
+      };
+      bs.onclick = function (e) {
+        var b = e.target.closest('.bub');
+        if (!b || b.classList.contains('pop')) return;
+        ding();
+        b.classList.add('pop');
+        n++;
+        $('#bsay').textContent = "B\u1EE5p! ".concat(n, " bong b\xF3ng \uD83C\uDF88");
+        if (n % 10 === 0) {
+          addStar();
+          bsay('Bé chọc được nhiều bong bóng quá! Giỏi quá!');
+        }
+      };
+      for (var i = 0; i < 4; i++) setTimeout(spawn, i * 400);
+      bubT = setInterval(spawn, 900);
+      bsay('Bé chọc bong bóng nào!');
+    },
+    peek: function peek() {
+      var set = shuf(ANI).slice(0, 6);
+      var open = 0;
+      bs.innerHTML = '<div class="big">' + set.map(function (a, i) {
+        return "<button class=\"cloud\" data-i=\"".concat(i, "\" aria-label=\"\u0110\xE1m m\xE2y\">\u2601\uFE0F</button>");
+      }).join('') + '</div><div class="row" style="justify-content:center;margin-top:14px"><button class="btn main" data-again="1">🔄 Chơi lại</button></div>';
+      bs.onclick = function (e) {
+        if (e.target.closest('[data-again]')) {
+          BM.peek();
+          return;
+        }
+        var b = e.target.closest('button[data-i]');
+        if (!b) return;
+        var a = set[+b.dataset.i];
+        hop(b);
+        if (!b.classList.contains('cloud')) {
+          ding();
+          bsay("".concat(a[1], " k\xEAu ").concat(a[2], "!"));
+          return;
+        }
+        b.classList.remove('cloud');
+        b.innerHTML = "".concat(a[0], "<span>").concat(a[1].replace('Con ', ''), "</span>");
+        A();
+        yay();
+        bsay("\xDA \xF2a! ".concat(a[1], "!"));
+        if (++open === set.length) {
+          addStar();
+          confetti();
+        }
+      };
+      bsay('Có gì sau đám mây nhỉ? Bé chạm xem!');
+    },
+    colors: function colors() {
+      var C = BC,
+        S = BSH;
+      var _round = function round() {
+        var items, q;
+        if (Math.random() < .55) {
+          items = shuf(C).slice(0, 2).map(function (c) {
+            return {
+              k: c[0],
+              say: 'màu ' + c[0],
+              h: "<span style=\"width:85%;height:85%;border-radius:50%;background:".concat(c[1], ";display:block;box-shadow:0 6px 0 rgba(0,0,0,.15)\"></span>")
+            };
+          });
+        } else {
+          var col = pick(C)[1];
+          items = shuf(S).slice(0, 2).map(function (s) {
+            return {
+              k: s[0],
+              say: 'hình ' + s[0],
+              h: "<span style=\"font-size:clamp(110px,24vw,180px);color:".concat(col, ";line-height:1\">").concat(s[1], "</span>")
+            };
+          });
+        }
+        var ans = items[0];
+        q = "\u0110\xE2u l\xE0 ".concat(ans.say, "?");
+        bs.innerHTML = "<div class=\"bigq\">".concat(q, "</div><div class=\"two\">").concat(shuf(items).map(function (it) {
+          return "<button data-k=\"".concat(it.k, "\" aria-label=\"").concat(it.say, "\">").concat(it.h, "</button>");
+        }).join(''), "</div>");
+        bsay(q);
+        bs.onclick = function (e) {
+          var b = e.target.closest('button[data-k]');
+          if (!b) return;
+          var it = items.find(function (x) {
+            return x.k === b.dataset.k;
+          });
+          if (it === ans) {
+            b.classList.add('ok');
+            A();
+            yay();
+            addStar();
+            bsay('Đúng rồi!', "\u0110\xE2y l\xE0 ".concat(it.say, "!"));
+            bs.onclick = null;
+            setTimeout(function () {
+              if (bMode === 'colors') _round();
+            }, 2400);
+          } else {
+            hop(b);
+            ding();
+            bsay("\u0110\xE2y l\xE0 ".concat(it.say, "."), "B\xE9 t\xECm ".concat(ans.say, " nh\xE9!"));
+          }
+        };
+      };
+      _round();
+    },
+    pads: function pads() {
+      var P = [['C5', '#ff595e', '🐶'], ['D5', '#ff924c', '🐱'], ['E5', '#ffca3a', '🐥'], ['G5', '#8ac926', '🐸'], ['A5', '#1982c4', '🐳']];
+      bs.innerHTML = '<div class="pads">' + P.map(function (p) {
+        return "<button data-n=\"".concat(p[0], "\" style=\"--c:").concat(p[1], "\" aria-label=\"").concat(SOL[p[0][0]], "\">").concat(p[2], "</button>");
+      }).join('') + '</div>';
+      bs.onclick = function (e) {
+        var b = e.target.closest('button[data-n]');
+        if (!b) return;
+        A();
+        playNote(b.dataset.n);
+        b.classList.add('on');
+        setTimeout(function () {
+          return b.classList.remove('on');
+        }, 150);
+        $('#bsay').textContent = SOL[b.dataset.n[0]] + ' 🎵';
+      };
+      bsay('Bé gõ đàn nào! Bấm đâu cũng hay.');
+    },
+    body: function body() {
+      var B = BB;
+      bs.innerHTML = tiles(B, function (x) {
+        return x[1];
+      });
+      bs.onclick = function (e) {
+        var b = e.target.closest('button');
+        if (!b) return;
+        var x = B[+b.dataset.i];
+        hop(b);
+        ding();
+        bsay(bodyPh(x));
+      };
+      bsay('Bé chạm vào hình nhé!');
+    }
+  };
+  $('#bmodes').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (b) {
+      A();
+      babyMode(b.dataset.m);
+    }
+  };
+  inits.baby = function () {
+    return babyMode('animals');
+  };
+  var FR = ['🍎', '🍌', '🍓', '🐟', '🐥', '⭐', '🚗', '🎈', '🐞', '🌸', '🍪', '🐸'];
+  var mLv = 1,
+    mAns = 0;
+  var grp = function grp(e, n) {
+    var x = arguments.length > 2 && arguments[2] !== undefined ? arguments[2] : 0;
+    return "<span class=\"grp\">".concat(Array.from({
+      length: n
+    }, function (_, i) {
+      return "<span class=\"".concat(i >= n - x ? 'x' : '', "\">").concat(e, "</span>");
+    }).join(''), "</span>");
+  };
+  $('#mlv').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    mLv = +b.dataset.l;
+    $$('#mlv button').forEach(function (x) {
+      return x.classList.toggle('sel', x === b);
+    });
+    _mathQ();
+  };
+  inits.math = _mathQ;
+  var LT = [['A', 'Áo', '👕'], ['Ă', 'Ăn', '🍚'], ['Â', 'Âm nhạc', '🎵'], ['B', 'Bóng', '⚽'], ['C', 'Cá', '🐟'], ['D', 'Dê', '🐐'], ['Đ', 'Đèn', '💡'], ['E', 'Em bé', '👶'], ['Ê', 'Ếch', '🐸'], ['G', 'Gà', '🐔'], ['H', 'Hoa', '🌸'], ['I', 'Im lặng', '🤫'], ['K', 'Kem', '🍦'], ['L', 'Lá', '🍃'], ['M', 'Mèo', '🐱'], ['N', 'Nấm', '🍄'], ['O', 'Ong', '🐝'], ['Ô', 'Ô', '☂️'], ['Ơ', 'Ớt', '🌶️'], ['P', 'Pin', '🔋'], ['Q', 'Quả', '🍎'], ['R', 'Rùa', '🐢'], ['S', 'Sao', '⭐'], ['T', 'Tàu', '🚢'], ['U', 'Ủng', '👢'], ['Ư', 'Ước mơ', '🌠'], ['V', 'Voi', '🐘'], ['X', 'Xe', '🚗'], ['Y', 'Yêu', '❤️']];
+  var LC = ['#ff595e', '#ff924c', '#e8b400', '#5fae1b', '#1982c4', '#6a4c93', '#e0479e'];
+  var AM = window.AM || {},
+    vox = new Audio();
+  var vq = [];
+  var LN = {
+    A: 'a',
+    Ă: 'á',
+    Â: 'ớ',
+    B: 'bờ',
+    C: 'cờ',
+    D: 'dờ',
+    Đ: 'đờ',
+    E: 'e',
+    Ê: 'ê',
+    G: 'gờ',
+    H: 'hờ',
+    I: 'i',
+    K: 'ca',
+    L: 'lờ',
+    M: 'mờ',
+    N: 'nờ',
+    O: 'o',
+    Ô: 'ô',
+    Ơ: 'ơ',
+    P: 'pờ',
+    Q: 'quờ',
+    R: 'rờ',
+    S: 'sờ',
+    T: 'tờ',
+    U: 'u',
+    Ư: 'ư',
+    V: 'vờ',
+    X: 'xờ',
+    Y: 'i dài'
+  };
+  var lph = function lph(x) {
+      return "Ch\u1EEF ".concat(LN[x[0]], ". ").concat(x[1], "!");
+    },
+    lq = function lq(x) {
+      return "".concat(x[1], " b\u1EAFt \u0111\u1EA7u b\u1EB1ng ch\u1EEF g\xEC?");
+    };
+  $('#abcGrid').innerHTML = LT.map(function (x, i) {
+    return "<button data-i=\"".concat(i, "\" style=\"background:").concat(LC[i % 7], "\" aria-label=\"Ch\u1EEF ").concat(x[0], "\">").concat(x[0], "</button>");
+  }).join('');
+  $('#abcGrid').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (b) showL(+b.dataset.i);
+  };
+  $('#abcq').onclick = function () {
+    $('#abcGrid').hidden = true;
+    $('#abcQuiz').hidden = false;
+    _abcQ();
+  };
+  $('#abcl').onclick = function () {
+    $('#abcGrid').hidden = false;
+    $('#abcQuiz').hidden = true;
+  };
+  var CAT = {
+    'con vật': ['🐶', '🐱', '🐰', '🐻', '🦊', '🐼', '🐯', '🐮'],
+    'trái cây': ['🍎', '🍌', '🍇', '🍓', '🍉', '🍍', '🍊', '🍒'],
+    'xe cộ': ['🚗', '🚌', '🚲', '✈️', '🚀', '🚂', '🚁', '🛵'],
+    'quần áo': ['👕', '👗', '👖', '🧢', '🧦', '👟', '🧥', '🧤'],
+    'đồ chơi': ['🧸', '🪀', '🪁', '⚽', '🎲', '🧩', '🎯', '🎈']
+  };
+  var PATS = ['AB', 'AAB', 'ABB', 'ABC', 'AABB'];
+  inits.logic = _logicQ;
+  var flip = [],
+    moves = 0,
+    got = 0,
+    lock = false;
+  $('#mem').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (!b || lock || b.classList.contains('up') || b.classList.contains('got')) return;
+    A();
+    b.classList.add('up');
+    b.setAttribute('aria-label', b.dataset.c);
+    tone(freq(flip.length ? 'G5' : 'C5'), .25, VO.box);
+    flip.push(b);
+    if (flip.length === 2) {
+      moves++;
+      $('#mmv').textContent = "S\u1ED1 l\u01B0\u1EE3t: ".concat(moves);
+      var _flip = flip,
+        _flip2 = _slicedToArray(_flip, 2),
+        x = _flip2[0],
+        y = _flip2[1];
+      if (x.dataset.c === y.dataset.c) {
+        x.classList.add('got');
+        y.classList.add('got');
+        flip = [];
+        got++;
+        addStar();
+        if (got === 6) {
+          confetti();
+          yay();
+          toast('Bé nhớ siêu giỏi! +3 ⭐');
+          speak('Bé nhớ siêu giỏi!');
+          addStar(3);
+        }
+      } else {
+        lock = true;
+        setTimeout(function () {
+          x.classList.remove('up');
+          y.classList.remove('up');
+          x.setAttribute('aria-label', 'Thẻ úp');
+          y.setAttribute('aria-label', 'Thẻ úp');
+          flip = [];
+          lock = false;
+        }, 900);
+      }
+    }
+  };
+  $('#mnew').onclick = memNew;
+  inits.mem = memNew;
+  var CH = ['Vẽ một con cá biết bay 🐟✈️', 'Vẽ ngôi nhà của bé trên mặt trăng 🌙', 'Vẽ một con vật có 6 cái chân 🐞', 'Vẽ cầu vồng và thêm một màu mới mà bé nghĩ ra 🌈', 'Vẽ chiếc xe chạy bằng kẹo 🍬', 'Vẽ khuôn mặt đang cười thật tươi 😄', 'Vẽ khu vườn có cây ra quả là đồ chơi 🌳', 'Vẽ một chú robot giúp mẹ nấu cơm 🤖', 'Vẽ thời tiết hôm nay ở nhà bé ☀️🌧️', 'Vẽ bạn thân của bé và hai bạn đang chơi gì 🤝'];
+  var PAL = ['#ff595e', '#ff924c', '#ffca3a', '#8ac926', '#1982c4', '#6a4c93', '#f15bb5', '#8b5a2b', '#222222', '#ffffff'];
+  var ST = ['⭐', '❤️', '🌸', '🐱', '🐶', '🦋', '☀️', '🌈', '🚗', '🎈'];
+  var pc = PAL[4],
+    stamp = null,
+    eraser = false,
+    drawing = false,
+    last = null;
+  var cv = $('#cv'),
+    cx = cv.getContext('2d');
+  var chT = function chT(c) {
+    return c.slice(0, c.lastIndexOf(' ')) + '!';
+  };
+  $('#pal').innerHTML = PAL.map(function (c) {
+    return "<button data-c=\"".concat(c, "\" style=\"background:").concat(c, "\" aria-label=\"M\xE0u ").concat(c, "\"></button>");
+  }).join('');
+  $('#stamps').innerHTML = ST.map(function (s) {
+    return "<button class=\"stamp\" data-s=\"".concat(s, "\" aria-label=\"H\xECnh d\xE1n ").concat(s, "\">").concat(s, "</button>");
+  }).join('');
+  $('#pal').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (b) {
+      pc = b.dataset.c;
+      stamp = null;
+      eraser = false;
+      selTool();
+    }
+  };
+  $('#stamps').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (b) {
+      stamp = stamp === b.dataset.s ? null : b.dataset.s;
+      eraser = false;
+      selTool();
+    }
+  };
+  $('#erase').onclick = function () {
+    eraser = !eraser;
+    stamp = null;
+    selTool();
+  };
+  $('#clr').onclick = clr;
+  $('#nchal').onclick = newChal;
+  var pt = function pt(e) {
+    if (e.touches) e = e.touches[0] || e.changedTouches[0];
+    var r = cv.getBoundingClientRect();
+    return {
+      x: (e.clientX - r.left) * cv.width / r.width,
+      y: (e.clientY - r.top) * cv.height / r.height
+    };
+  };
+  var _ref4 = PE ? ['pointerdown', 'pointermove', 'pointerup'] : ['touchstart', 'touchmove', 'touchend'],
+    _ref5 = _slicedToArray(_ref4, 3),
+    EV_D = _ref5[0],
+    EV_M = _ref5[1],
+    EV_U = _ref5[2];
+  cv.addEventListener(EV_D, function (e) {
+    e.preventDefault();
+    var p = pt(e);
+    if (stamp) {
+      var s = +$('#bsz').value * 4 + 30;
+      cx.font = "".concat(s, "px serif");
+      cx.textAlign = 'center';
+      cx.textBaseline = 'middle';
+      cx.fillText(stamp, p.x, p.y);
+      A();
+      tone(freq('E5'), .2, VO.box);
+      return;
+    }
+    drawing = true;
+    last = p;
+    if (PE) cv.setPointerCapture(e.pointerId);
+    dot(p, p);
+  });
+  cv.addEventListener(EV_M, function (e) {
+    if (!drawing) return;
+    e.preventDefault();
+    var p = pt(e);
+    dot(last, p);
+    last = p;
+  });
+  [EV_U, PE ? 'pointercancel' : 'touchcancel'].forEach(function (t) {
+    return cv.addEventListener(t, function () {
+      return drawing = false;
+    });
+  });
+  inits.draw = function () {
+    clr();
+    newChal();
+    selTool();
+  };
+  var QS = ['Nếu con là một chú mèo biết bay, con sẽ bay đến đâu?', 'Một chiếc thìa có thể dùng để làm gì nữa ngoài ăn cơm? Con nghĩ ra 3 cách nhé!', 'Con hãy đặt tên cho một loại quả chưa ai thấy bao giờ.', 'Nếu mưa có màu, con muốn mưa màu gì? Vì sao?', 'Con tìm 3 thứ màu đỏ ở quanh nhà nào!', 'Nếu đồ chơi của con biết nói, chúng sẽ nói gì với con?', 'Con hãy nghĩ ra một bài hát chỉ dùng 3 nốt Đô, Rê, Mi.', 'Cái gì tròn tròn mà ăn được? Con kể thật nhiều nhé!', 'Nếu con được làm cô giáo một ngày, con sẽ dạy các bạn điều gì?', 'Con kể một câu chuyện có con voi, chiếc ô và cái bánh.', 'Vì sao lá cây có màu xanh? Con đoán thử xem!', 'Nếu con có một chiếc hộp thần kỳ, con muốn bỏ gì vào đó?', 'Con hãy bắt chước tiếng của 3 con vật mà con thích.', 'Mặt trời đi ngủ ở đâu nhỉ?'];
+  var PR = ['Thêm vào app trò chơi “Đố tai”: đàn phát một nốt, bé đoán đó là Đô, Rê hay Mi, đúng được sao thưởng.', 'Thêm 3 bài hát dân gian không có bản quyền vào mục Đàn piano, có chế độ hướng dẫn từng nốt như các bài hiện có.', 'Thêm mục “Học tiếng Anh”: con vật, màu sắc và số đếm 1–10, có hình và đọc phát âm.', 'Thêm trò “Ghép hình” 3×3 với hình con vật, phù hợp bé 4–6 tuổi, có âm thanh khen khi ghép xong.', 'Thêm mục “Xem đồng hồ”: bé kéo kim để học giờ đúng và giờ rưỡi.', 'Thêm bảng “Việc tốt mỗi ngày” (đánh răng, dọn đồ chơi, đọc sách), mỗi việc xong được một sticker.', 'Thêm hẹn giờ: sau 20 phút chơi, app nhắc bé nghỉ mắt và đứng dậy vận động 1 phút với bài tập vui.', 'Thêm trò “Kể chuyện tiếp”: app đưa ra 3 hình ngẫu nhiên, bé tự kể một câu chuyện nối chúng lại.', 'Cho app chào bé bằng tên: thêm ô để ba mẹ nhập tên bé và lưu lại.', 'Thêm cửa hàng sticker: bé dùng sao tích được để đổi lấy hình dán dùng trong mục Vẽ sáng tạo.'];
+  $('#nq').onclick = newQ;
+  $('#prs').innerHTML = PR.map(function (p, i) {
+    return "<div class=\"pr\"><p id=\"p".concat(i, "\">").concat(p, "</p><button class=\"btn\" data-i=\"").concat(i, "\">Ch\xE9p</button></div>");
+  }).join('');
+  $('#prs').onclick = function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    var t = PR[+b.dataset.i];
+    var sel = function sel() {
+      var r = document.createRange();
+      r.selectNodeContents($('#p' + b.dataset.i));
+      var s = getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+      b.textContent = 'Nhấn Ctrl+C';
+    };
+    try {
+      navigator.clipboard.writeText(t).then(function () {
+        b.textContent = 'Đã chép ✓';
+      }, sel);
+    } catch (err) {
+      sel();
+    }
+    setTimeout(function () {
+      return b.textContent = 'Chép';
+    }, 1800);
+  };
+  inits.ideas = newQ;
+  try {
+    if (navigator.audioSession) navigator.audioSession.type = 'playback';
+  } catch (e) {}
+  {
+    var b = document.getElementById('boot');
+    if (b) b.remove();
+  }
+  window.allPhrases = function () {
+    var col = [].concat(_toConsumableArray(BC.map(function (c) {
+      return 'màu ' + c[0];
+    })), _toConsumableArray(BSH.map(function (s) {
+      return 'hình ' + s[0];
+    })));
+    return _toConsumableArray(new Set([].concat(_toConsumableArray(LT.map(lph)), _toConsumableArray(LT.map(lq)), ['Đúng rồi!', 'Bé thử chữ khác nhé!'], _toConsumableArray(ANI.map(function (a) {
+      return "".concat(a[1], " k\xEAu ").concat(a[2], "!");
+    })), _toConsumableArray(ANI.map(function (a) {
+      return "\xDA \xF2a! ".concat(a[1], "!");
+    })), _toConsumableArray(col.flatMap(function (x) {
+      return ["\u0110\xE2u l\xE0 ".concat(x, "?"), "\u0110\xE2y l\xE0 ".concat(x, "!"), "\u0110\xE2y l\xE0 ".concat(x, "."), "B\xE9 t\xECm ".concat(x, " nh\xE9!")];
+    })), _toConsumableArray(BB.map(bodyPh)), ['Bé chạm vào con vật nhé!', 'Bé chọc bong bóng nào!', 'Bé chọc được nhiều bong bóng quá! Giỏi quá!', 'Có gì sau đám mây nhỉ? Bé chạm xem!', 'Bé gõ đàn nào! Bấm đâu cũng hay.', 'Bé chạm vào hình nhé!'], _toConsumableArray(PRAISE), ['Bé đếm lại thử nhé!', 'Hình nào tiếp theo?', 'Cái nào không cùng nhóm?', 'Bé đã tìm ra quy luật!', 'Bé quan sát kỹ thêm chút nữa nhé!'], _toConsumableArray(Object.keys(CAT).flatMap(function (b) {
+      return Object.keys(CAT).filter(function (a) {
+        return a !== b;
+      }).map(function (a) {
+        return "\u0110\xF3 l\xE0 ".concat(b, ", c\xF2n l\u1EA1i l\xE0 ").concat(a, ".");
+      });
+    })), ['Hoan hô! Bé đàn xong bài rồi!', 'Bé nhớ siêu giỏi!'], _toConsumableArray(CH.map(chT)), QS)));
+  };
 }
 </script>
 </body>
