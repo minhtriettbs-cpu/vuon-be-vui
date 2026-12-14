@@ -151,6 +151,10 @@ select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;padding:4p
 </style>
 </head>
 <body>
+<div id="boot" style="position:fixed;left:8px;right:8px;bottom:8px;z-index:99;background:#2b2340;color:#fff;padding:10px 14px;border-radius:14px;font:15px/1.4 system-ui,sans-serif">Đang tải app… Nếu dòng này không biến mất, app chưa chạy được trên máy này. Hãy mở link bằng Safari (không mở file trong ứng dụng Tệp).</div>
+<script>
+window.onerror=function(m,src,line,col){var b=document.getElementById('boot');if(b){b.style.background='#c0392b';b.textContent='Lỗi: '+m+' (dòng '+line+':'+col+'). Chụp màn hình này gửi cho người làm app nhé.'}};
+</script>
 <header>
   <div class="top">
     <div><h1>Vườn bé vui</h1><p class="hi">Vừa học vừa chơi — mỗi câu đúng được một ngôi sao!</p></div>
@@ -296,10 +300,12 @@ let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('sh
 function confetti(){for(let i=0;i<18;i++){const s=document.createElement('span');s.className='cf';s.textContent=pick(['⭐','🎉','🌟','🎈','💖']);s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2300)}}
 
 /* ---------- Audio ---------- */
-let ac;function A(){if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ac=new C()}if(ac.state!=='running'&&ac.resume)ac.resume().catch(()=>{});return ac}
+/* Chạy được cả trên iPad/iPhone đời cũ (iOS 11–12): không dùng flat(), fromEntries, pointer events bắt buộc. */
+const flat=a=>[].concat.apply([],a),quiet=p=>{if(p&&p.catch)p.catch(()=>{})},PE=!!window.PointerEvent;
+let ac;function A(){if(!ac){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ac=new C()}if(ac.state!=='running'&&ac.resume)quiet(ac.resume());return ac}
 /* iPad/iPhone chỉ cho phát tiếng sau một lần chạm (touchend/click): mở khoá âm thanh ở lần chạm đầu. */
 function unlock(){const a=A();if(a){const s=a.createBufferSource();s.buffer=a.createBuffer(1,1,22050);s.connect(a.destination);s.start(0)}
-  if(!vox.src){vox.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=';vox.play().catch(()=>{})}}
+  if(!vox.src){vox.src='data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAESsAACJWAAACABAAZGF0YQAAAAA=';quiet(vox.play())}}
 ['touchend','click'].forEach(t=>document.addEventListener(t,unlock,true));
 const PC={C:0,'C#':1,D:2,'D#':3,E:4,F:5,'F#':6,G:7,'G#':8,A:9,'A#':10,B:11};
 const freq=n=>{const m=n.match(/^([A-G]#?)(\d)$/);return 440*2**((12*(+m[2]+1)+PC[m[1]]-69)/12)};
@@ -321,7 +327,7 @@ $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 const SOL={C:'Đô',D:'Rê',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'};
 const COL={C:'#ff595e',D:'#ff924c',E:'#e8b400',F:'#5fae1b',G:'#1982c4',A:'#6a4c93',B:'#e0479e'};
 const KEYS={a:'C4',s:'D4',d:'E4',f:'F4',g:'G4',h:'A4',j:'B4',q:'C5',w:'D5',e:'E5',r:'F5',t:'G5',y:'A5',u:'B5'};
-const KEYOF=Object.fromEntries(Object.entries(KEYS).map(([k,v])=>[v,k.toUpperCase()]));
+const KEYOF={};Object.keys(KEYS).forEach(k=>KEYOF[KEYS[k]]=k.toUpperCase());
 const WH=[];[4,5].forEach(o=>'CDEFGAB'.split('').forEach(l=>WH.push(l+o)));
 const kb=$('#kb');
 kb.innerHTML=WH.map(n=>`<button class="w" data-n="${n}" style="--c:${COL[n[0]]}" aria-label="${SOL[n[0]]}${n[1]==='5'?' cao':''}"><i>${SOL[n[0]]}</i><small>${KEYOF[n]}</small></button>`).join('')
@@ -339,7 +345,7 @@ const SONGS=[
  {t:'Kìa con bướm vàng',e:'🦋',lv:'Vừa',s:'G4 A4 B4 G4 G4 A4 B4 G4 B4 C5 D5:2 B4 C5 D5:2 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 D5:.5 E5:.5 D5:.5 C5:.5 B4 G4 G4 D4 G4:2 G4 D4 G4:2'},
  {t:'Mừng sinh nhật',e:'🎂',lv:'Vừa',s:'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2 G4:.75 G4:.25 G5 E5 C5 B4 A4:2 F5:.75 F5:.25 E5 C5 D5 C5:2'},
  {t:'Khúc ca niềm vui',e:'🎉',lv:'Khó',s:'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2'}
-].map(s=>({...s,n:s.s.split(' ').map(x=>{const[a,b]=x.split(':');return{n:a,l:b?+b:1}})}));
+].map(s=>Object.assign({},s,{n:s.s.split(' ').map(x=>{const[a,b]=x.split(':');return{n:a,l:b?+b:1}})}));
 $('#songs').innerHTML=SONGS.map((s,i)=>`<button class="song" data-i="${i}"><span class="e">${s.e}</span><b>${s.t}</b><em>${s.lv} · ${s.n.length} nốt</em></button>`).join('');
 
 let song=null,pos=0,demoT=[],recOn=false,recArr=[],recT0=0;
@@ -367,7 +373,7 @@ function press(n){A();playNote(n);flash(n);bubble(n);
     if(pos===song.n.length){addStar(3);confetti();setTimeout(yay,300);toast('Bé đàn xong bài! +3 ⭐');setTimeout(()=>speak('Hoan hô! Bé đàn xong bài rồi!'),900);say(`Hoan hô! Bé đã đàn xong “${song.t}”. Bấm Chơi lại từ đầu hoặc chọn bài khác nhé.`)}
     else if(pos%8===0)say(pick(PRAISE)+' Tiếp tục nào!')}
   else{const el=keyEl(want);el.classList.remove('shake');void el.offsetWidth;el.classList.add('shake');say(`Gần đúng rồi! Bé tìm phím ${SOL[want[0]]} màu ${'đỏ cam vàng xanh-lá xanh-dương tím hồng'.split(' ')['CDEFGAB'.indexOf(want[0])].replace('-',' ')} có ngón tay 👇 nhé.`)}}
-kb.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-n]');if(b){e.preventDefault();press(b.dataset.n)}});
+(PE?['pointerdown']:['touchstart','mousedown']).forEach(t=>kb.addEventListener(t,e=>{const b=e.target.closest('[data-n]');if(b){e.preventDefault();press(b.dataset.n)}}));
 document.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;if(!$('#piano').classList.contains('on'))return;if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))return;const n=KEYS[e.key.toLowerCase()];if(n){e.preventDefault();press(n)}});
 
 /* ---------- Baby (2 tuổi) ---------- */
@@ -445,9 +451,9 @@ const LT=[['A','Áo','👕'],['Ă','Ăn','🍚'],['Â','Âm nhạc','🎵'],['B'
 const LC=['#ff595e','#ff924c','#e8b400','#5fae1b','#1982c4','#6a4c93','#e0479e'];
 /* Giọng đọc: phát file mp3 giọng nữ tiếng Việt thu sẵn (audio/am_thanh.js); nếu thiếu thì dùng giọng tiếng Việt của máy, không có thì im lặng. */
 const AM=window.AM||{},vox=new Audio();let vq=[];
-function speak(...p){vq=p.flat().filter(Boolean);try{speechSynthesis.cancel()}catch(e){}vox.pause();nextV()}
+function speak(...p){vq=flat(p).filter(Boolean);try{speechSynthesis.cancel()}catch(e){}vox.pause();nextV()}
 function nextV(){const t=vq.shift();if(!t)return;const f=AM[t];
-  if(f){vox.src=f;vox.onended=nextV;vox.play().catch(()=>{});return}
+  if(f){vox.src=f;vox.onended=nextV;quiet(vox.play());return}
   try{const v=speechSynthesis.getVoices().find(v=>/^vi/i.test(v.lang));if(!v){nextV();return}
     const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.85;u.onend=nextV;speechSynthesis.speak(u)}catch(e){}}
 const LN={A:'a',Ă:'á',Â:'ớ',B:'bờ',C:'cờ',D:'dờ',Đ:'đờ',E:'e',Ê:'ê',G:'gờ',H:'hờ',I:'i',K:'ca',L:'lờ',M:'mờ',N:'nờ',O:'o',Ô:'ô',Ơ:'ơ',P:'pờ',Q:'quờ',R:'rờ',S:'sờ',T:'tờ',U:'u',Ư:'ư',V:'vờ',X:'xờ',Y:'i dài'};
@@ -479,7 +485,7 @@ inits.logic=logicQ;
 
 /* ---------- Memory ---------- */
 let flip=[],moves=0,got=0,lock=false;
-function memNew(){const set=shuf(Object.values(CAT).flat()).slice(0,6);const cards=shuf([...set,...set]);flip=[];moves=0;got=0;lock=false;$('#mmv').textContent='';
+function memNew(){const set=shuf(flat(Object.values(CAT))).slice(0,6);const cards=shuf([...set,...set]);flip=[];moves=0;got=0;lock=false;$('#mmv').textContent='';
   $('#mem').innerHTML=cards.map(c=>`<button data-c="${c}" aria-label="Thẻ úp">${c}</button>`).join('')}
 $('#mem').onclick=e=>{const b=e.target.closest('button');if(!b||lock||b.classList.contains('up')||b.classList.contains('got'))return;A();
   b.classList.add('up');b.setAttribute('aria-label',b.dataset.c);tone(freq(flip.length?'G5':'C5'),.25,VO.box);flip.push(b);
@@ -505,12 +511,13 @@ $('#pal').onclick=e=>{const b=e.target.closest('button');if(b){pc=b.dataset.c;st
 $('#stamps').onclick=e=>{const b=e.target.closest('button');if(b){stamp=stamp===b.dataset.s?null:b.dataset.s;eraser=false;selTool()}};
 $('#erase').onclick=()=>{eraser=!eraser;stamp=null;selTool()};
 $('#clr').onclick=clr;$('#nchal').onclick=newChal;
-const pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height}};
-cv.addEventListener('pointerdown',e=>{e.preventDefault();const p=pt(e);
+const pt=e=>{if(e.touches)e=e.touches[0]||e.changedTouches[0];const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height}};
+const [EV_D,EV_M,EV_U]=PE?['pointerdown','pointermove','pointerup']:['touchstart','touchmove','touchend'];
+cv.addEventListener(EV_D,e=>{e.preventDefault();const p=pt(e);
   if(stamp){const s=+$('#bsz').value*4+30;cx.font=`${s}px serif`;cx.textAlign='center';cx.textBaseline='middle';cx.fillText(stamp,p.x,p.y);A();tone(freq('E5'),.2,VO.box);return}
-  drawing=true;last=p;cv.setPointerCapture(e.pointerId);dot(p,p)});
-cv.addEventListener('pointermove',e=>{if(!drawing)return;const p=pt(e);dot(last,p);last=p});
-['pointerup','pointercancel'].forEach(t=>cv.addEventListener(t,()=>drawing=false));
+  drawing=true;last=p;if(PE)cv.setPointerCapture(e.pointerId);dot(p,p)});
+cv.addEventListener(EV_M,e=>{if(!drawing)return;e.preventDefault();const p=pt(e);dot(last,p);last=p});
+[EV_U,PE?'pointercancel':'touchcancel'].forEach(t=>cv.addEventListener(t,()=>drawing=false));
 function dot(a,b){cx.strokeStyle=eraser?'#fff':pc;cx.lineWidth=+$('#bsz').value*(eraser?2:1);cx.lineCap=cx.lineJoin='round';cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}
 inits.draw=()=>{clr();newChal();selTool()};
 
@@ -525,6 +532,7 @@ $('#prs').onclick=async e=>{const b=e.target.closest('button');if(!b)return;cons
   setTimeout(()=>b.textContent='Chép',1800)};
 inits.ideas=newQ;
 try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+{const b=document.getElementById('boot');if(b)b.remove()}
 
 /* Mọi câu app đọc – tao_giong.py dùng hàm này để thu sẵn giọng đọc. Thêm câu mới thì thêm vào đây. */
 window.allPhrases=()=>{const col=[...BC.map(c=>'màu '+c[0]),...BSH.map(s=>'hình '+s[0])];
